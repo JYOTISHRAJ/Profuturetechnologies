@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
     mobileMenuBtn.addEventListener('click', () => {
       mobileMenu.classList.toggle('hidden');
       mobileMenu.classList.toggle('flex');
-      
+
       // Toggle icon
       menuIconOpen.classList.toggle('hidden');
       menuIconClose.classList.toggle('hidden');
@@ -49,10 +49,10 @@ document.addEventListener('DOMContentLoaded', () => {
     statNumbers.forEach(counter => {
       const target = +counter.getAttribute('data-target');
       const count = +counter.innerText.replace('+', '').replace('%', '');
-      
+
       // Calculate increment
       const increment = Math.ceil(target / speed);
-      
+
       if (count < target) {
         // Add increment
         const nextValue = count + increment;
@@ -91,7 +91,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function showSlide(index) {
     if (testimonials.length === 0) return;
-    
+
     // Boundary checks
     if (index >= testimonials.length) currentSlide = 0;
     else if (index < 0) currentSlide = testimonials.length - 1;
