@@ -1,0 +1,348 @@
+const express = require('express');
+const path = require('path');
+const compression = require('compression');
+const helmet = require('helmet');
+const app = express();
+const projects = require('./data/projects');
+const services = require('./data/services');
+const programmatic = require('./data/programmatic');
+const industries = require('./data/industries');
+const blogs = require('./data/blogs');
+
+const PORT = process.env.PORT || 3000;
+
+// Enable Asset Compression
+app.use(compression());
+
+// Enable Security Headers (excluding CSP to avoid blocking fonts/SVGs, or custom set)
+app.use(
+  helmet({
+    contentSecurityPolicy: false,
+    crossOriginEmbedderPolicy: false,
+  })
+);
+
+// Custom caching strategy for static resources (optimizing FCP & LCP)
+app.use((req, res, next) => {
+  if (req.url.match(/\.(css|js|png|jpg|jpeg|gif|ico|woff|woff2|svg)$/)) {
+    res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
+  } else {
+    res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
+  }
+  next();
+});
+
+// Middleware to inject path and dynamic request details into res.locals for EJS head tags
+app.use((req, res, next) => {
+  res.locals.currentUrl = `${req.protocol}://${req.get('host')}${req.originalUrl}`;
+  res.locals.path = req.path;
+  next();
+});
+
+// Set up static files directory
+app.use(express.static(path.join(__dirname, 'public')));
+
+// Set up template engine EJS
+app.set('view engine', 'ejs');
+app.set('views', path.join(__dirname, 'views'));
+
+// Robots.txt Route (Dynamic)
+app.get('/robots.txt', (req, res) => {
+  res.header('Content-Type', 'text/plain');
+  res.send(`User-agent: *
+Allow: /
+Disallow: /search
+
+Sitemap: https://zynithtechnologies.com/sitemap.xml
+`);
+});
+
+// Sitemap.xml Route (Dynamic)
+app.get('/sitemap.xml', (req, res) => {
+  res.header('Content-Type', 'application/xml');
+  
+  let xml = '<?xml version="1.0" encoding="UTF-8"?>\n';
+  xml += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n';
+  
+  const addUrl = (loc, priority, changefreq = 'weekly') => {
+    xml += '  <url>\n';
+    xml += `    <loc>https://zynithtechnologies.com${loc}</loc>\n`;
+    xml += `    <changefreq>${changefreq}</changefreq>\n`;
+    xml += `    <priority>${priority}</priority>\n`;
+    xml += '  </url>\n';
+  };
+  
+  // Add static routes
+  addUrl('/', '1.0', 'daily');
+  addUrl('/about', '0.8');
+  addUrl('/contact', '0.8');
+  addUrl('/services', '0.9');
+  addUrl('/portfolio', '0.9');
+  addUrl('/blog', '0.8', 'daily');
+  addUrl('/leadership', '0.7');
+  addUrl('/technologies', '0.7');
+  addUrl('/process', '0.7');
+  addUrl('/trust-signals', '0.7');
+  
+  // Add service details dynamic routes
+  services.forEach(service => {
+    addUrl(`/services/${service.id}`, '0.8');
+  });
+  
+  // Add project details dynamic routes
+  projects.forEach(project => {
+    addUrl(`/portfolio/${project.id}`, '0.8');
+    addUrl(`/case-studies/${project.id}`, '0.8');
+  });
+
+  // Add Blog Cluster Articles
+  blogs.forEach(blog => {
+    addUrl(`/blog/${blog.slug}`, '0.8', 'weekly');
+  });
+
+  // Add Backlink-Magnet Calculators
+  const calculators = ['software-cost-calculator', 'erp-cost-calculator', 'ai-cost-calculator'];
+  calculators.forEach(calcId => {
+    addUrl(`/tools/${calcId}`, '0.7');
+  });
+
+  // Add 10 Industry Landing Pages
+  Object.keys(industries).forEach(indKey => {
+    addUrl(`/software-development-${indKey}`, '0.8');
+  });
+
+  // Add 70 Programmatic Local Landing Pages (7 services * 10 cities)
+  Object.keys(programmatic.servicesData).forEach(serviceKey => {
+    Object.keys(programmatic.citiesData).forEach(cityKey => {
+      addUrl(`/${serviceKey}-development-company-${cityKey}`, '0.8');
+    });
+  });
+  
+  xml += '</urlset>';
+  res.send(xml);
+});
+
+// Main Route
+app.get('/', (req, res) => {
+  res.render('index', {
+    title: 'Zynith Technologies | Transforming Ideas Into Scalable Digital Solutions',
+    companyName: 'ZYNITH TECHNOLOGIES',
+    activePage: 'home'
+  });
+});
+
+// About Us Route
+app.get('/about', (req, res) => {
+  res.render('about', {
+    title: 'About Zynith Technologies | Who We Are & Our Journey',
+    companyName: 'ZYNITH TECHNOLOGIES',
+    activePage: 'about'
+  });
+});
+
+// Contact Us Route
+app.get('/contact', (req, res) => {
+  res.render('contact', {
+    title: 'Contact Us | Zynith Technologies | Let\'s Build Something Amazing Together',
+    companyName: 'ZYNITH TECHNOLOGIES',
+    activePage: 'contact'
+  });
+});
+
+// Portfolio Route
+app.get('/portfolio', (req, res) => {
+  res.render('portfolio', {
+    title: 'Portfolio | Zynith Technologies | Explore Our Digital Masterpieces',
+    companyName: 'ZYNITH TECHNOLOGIES',
+    activePage: 'portfolio',
+    projects: projects
+  });
+});
+
+// Solution Detail Route
+app.get('/portfolio/:projectId', (req, res) => {
+  const project = projects.find(p => p.id === req.params.projectId);
+  if (!project) {
+    return res.status(404).send('Project Not Found');
+  }
+  res.render('solution_detail', {
+    title: `${project.name} | Zynith Technologies Solutions`,
+    companyName: 'ZYNITH TECHNOLOGIES',
+    activePage: 'portfolio',
+    project: project,
+    allProjects: projects
+  });
+});
+
+// Services Listing Route
+app.get('/services', (req, res) => {
+  res.render('services', {
+    title: 'Enterprise Services | ZYNITH Technologies',
+    companyName: 'ZYNITH TECHNOLOGIES',
+    activePage: 'services',
+    services: services
+  });
+});
+
+// Service Detail Route
+app.get('/services/:serviceId', (req, res) => {
+  const service = services.find(s => s.id === req.params.serviceId);
+  if (!service) {
+    return res.status(404).send('Service Not Found');
+  }
+  res.render('service_detail', {
+    title: `${service.heroTitle} | ZYNITH Technologies`,
+    companyName: 'ZYNITH TECHNOLOGIES',
+    activePage: 'services',
+    service: service,
+    allProjects: projects
+  });
+});
+
+// ==============================================
+// ENTERPRISE SEO SCALE ROUTING INFRASTRUCTURE
+// ==============================================
+
+// 1. Blog Cluster Routes
+app.get('/blog', (req, res) => {
+  res.render('blog_list', {
+    title: 'Enterprise Engineering Blog | ZYNITH Technologies',
+    companyName: 'ZYNITH TECHNOLOGIES',
+    activePage: 'blog',
+    blogs: blogs
+  });
+});
+
+app.get('/blog/:slug', (req, res) => {
+  const blog = blogs.find(b => b.slug === req.params.slug);
+  if (!blog) {
+    return res.status(404).send('Article Not Found');
+  }
+  res.render('blog_detail', {
+    title: blog.metaTitle,
+    description: blog.metaDescription,
+    keywords: blog.metaKeywords,
+    companyName: 'ZYNITH TECHNOLOGIES',
+    activePage: 'blog',
+    blog: blog,
+    allBlogs: blogs
+  });
+});
+
+// 2. EEAT Domination Routes
+app.get('/leadership', (req, res) => {
+  res.render('eeat_page', {
+    title: 'Executive Leadership & Technical Architects | ZYNITH Technologies',
+    companyName: 'ZYNITH TECHNOLOGIES',
+    activePage: 'about',
+    type: 'leadership'
+  });
+});
+
+app.get('/technologies', (req, res) => {
+  res.render('eeat_page', {
+    title: 'Enterprise Technology Stack Index | ZYNITH Technologies',
+    companyName: 'ZYNITH TECHNOLOGIES',
+    activePage: 'about',
+    type: 'technologies'
+  });
+});
+
+app.get('/process', (req, res) => {
+  res.render('eeat_page', {
+    title: 'Proven 7-Step Software Engineering Process | ZYNITH Technologies',
+    companyName: 'ZYNITH TECHNOLOGIES',
+    activePage: 'about',
+    type: 'process'
+  });
+});
+
+app.get('/trust-signals', (req, res) => {
+  res.render('eeat_page', {
+    title: 'Compliance, Certifications & SLA Security Trust | ZYNITH Technologies',
+    companyName: 'ZYNITH TECHNOLOGIES',
+    activePage: 'about',
+    type: 'trust-signals'
+  });
+});
+
+// 3. Case Study Alias Route
+app.get('/case-studies/:projectId', (req, res) => {
+  const project = projects.find(p => p.id === req.params.projectId);
+  if (!project) {
+    return res.status(404).send('Project Not Found');
+  }
+  res.render('solution_detail', {
+    title: `${project.name} Case Study | ZYNITH Technologies`,
+    companyName: 'ZYNITH TECHNOLOGIES',
+    activePage: 'portfolio',
+    project: project,
+    allProjects: projects
+  });
+});
+
+// 4. Interactive Backlink-Magnet Calculators
+app.get('/tools/:toolId', (req, res) => {
+  const toolId = req.params.toolId;
+  let calcTitle = "";
+  if (toolId === 'software-cost-calculator') {
+    calcTitle = "Custom Software Development Cost Estimator";
+  } else if (toolId === 'erp-cost-calculator') {
+    calcTitle = "Enterprise ERP Cost & ROI Estimator";
+  } else if (toolId === 'ai-cost-calculator') {
+    calcTitle = "Generative AI & Agent Development Cost Estimator";
+  } else {
+    return res.status(404).send('Tool Not Found');
+  }
+
+  res.render('calculator', {
+    title: `${calcTitle} | Interactive SEO Tools | ZYNITH Technologies`,
+    companyName: 'ZYNITH TECHNOLOGIES',
+    activePage: 'portfolio',
+    calculatorId: toolId,
+    calcTitle: calcTitle
+  });
+});
+
+// 5. Industry Landing Pages Route
+app.get('/software-development-:industry', (req, res) => {
+  const indKey = req.params.industry;
+  const industry = industries[indKey];
+  if (!industry) {
+    return res.status(404).send('Industry Verticals Not Found');
+  }
+
+  res.render('industry_seo', {
+    title: industry.metaTitle,
+    description: industry.metaDescription,
+    keywords: industry.metaKeywords,
+    companyName: 'ZYNITH TECHNOLOGIES',
+    activePage: 'services',
+    industry: industry
+  });
+});
+
+// 6. Programmatic local landing pages
+app.get('/:serviceId-development-company-:cityId', (req, res) => {
+  const serviceKey = req.params.serviceId;
+  const cityKey = req.params.cityId;
+  const pageData = programmatic.generateProgrammaticPage(serviceKey, cityKey);
+  
+  if (!pageData) {
+    return res.status(404).send('Local Service Hub Not Found');
+  }
+
+  res.render('programmatic_seo', {
+    title: pageData.metaTitle,
+    description: pageData.metaDescription,
+    keywords: pageData.metaKeywords,
+    companyName: 'ZYNITH TECHNOLOGIES',
+    activePage: 'services',
+    page: pageData
+  });
+});
+
+// Start Server
+app.listen(PORT, () => {
+  console.log(`Server is running at http://localhost:${PORT}`);
+});
