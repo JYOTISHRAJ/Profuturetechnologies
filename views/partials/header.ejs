@@ -1,13 +1,17 @@
 <header
   class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/40 glassmorphism border-b border-slate-200/50">
+  <!-- Scroll Progress Indicator Bar -->
+  <div id="scroll-progress"
+    class="absolute top-0 left-0 h-1 bg-gradient-to-r from-brand-blue-light to-[#ffb700] z-50 transition-all duration-100"
+    style="width: 0%;"></div>
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="flex items-center justify-between h-20">
 
       <!-- Logo Section -->
       <div class="flex-shrink-0 flex items-center">
-        <a href="/" class="flex items-center" aria-label="ZYNITH Technologies Home">
-          <img src="/images/logo.png" alt="Zynith Technologies Logo"
-            class="h-12 w-auto object-contain transition-transform duration-300 hover:scale-105" decoding="async" />
+        <a href="/" class="flex items-center" aria-label="PROFUTURE Technologies Home">
+          <img src="/images/logo.png" alt="Profuture Technologies Logo"
+            class="h-28 w-auto object-contain transition-transform duration-300 hover:scale-105" decoding="async" />
         </a>
       </div>
 
@@ -28,26 +32,38 @@
           </a>
           <!-- Dropdown menu -->
           <div
-            class="absolute left-0 mt-2 w-56 rounded-xl shadow-premium bg-white border border-slate-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+            class="absolute left-0 mt-2 w-64 rounded-xl shadow-premium bg-white border border-slate-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
             <div class="py-2 px-1">
-              <a href="/services/web-development"
-                class="block px-4 py-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-brand-blue rounded-lg transition-colors">Web
-                Development</a>
+              <a href="/services/website-design-development"
+                class="block px-4 py-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-brand-blue rounded-lg transition-colors">Website
+                Design & Dev</a>
               <a href="/services/mobile-app-development"
                 class="block px-4 py-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-brand-blue rounded-lg transition-colors">Mobile
                 App Development</a>
-              <a href="/services/ui-ux-design"
-                class="block px-4 py-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-brand-blue rounded-lg transition-colors">UI/UX
-                Design</a>
-              <a href="/services/cloud-solutions"
-                class="block px-4 py-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-brand-blue rounded-lg transition-colors">Cloud
-                Solutions</a>
-              <a href="/services/digital-marketing"
-                class="block px-4 py-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-brand-blue rounded-lg transition-colors">Digital
-                Marketing</a>
-              <a href="/services/ai-solutions"
+              <a href="/services/erp-crm-solutions"
+                class="block px-4 py-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-brand-blue rounded-lg transition-colors">ERP
+                & CRM Solutions</a>
+              <a href="/services/saas-products"
+                class="block px-4 py-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-brand-blue rounded-lg transition-colors">SaaS
+                Products</a>
+              <a href="/services/ai-machine-learning-solutions"
                 class="block px-4 py-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-brand-blue rounded-lg transition-colors">AI
-                Solutions</a>
+                & Machine Learning</a>
+              <a href="/services/digital-marketing-services"
+                class="block px-4 py-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-brand-blue rounded-lg transition-colors">Digital
+                Marketing Services</a>
+              <a href="/services/graphic-creative-services"
+                class="block px-4 py-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-brand-blue rounded-lg transition-colors">Graphic
+                & Creative Services</a>
+              <a href="/services/cloud-devops-services"
+                class="block px-4 py-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-brand-blue rounded-lg transition-colors">Cloud
+                & DevOps Services</a>
+              <a href="/services/cyber-security-services"
+                class="block px-4 py-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-brand-blue rounded-lg transition-colors">Cyber
+                Security Services</a>
+              <a href="/services/web-hosting-services"
+                class="block px-4 py-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-brand-blue rounded-lg transition-colors">Web
+                Hosting Services</a>
             </div>
           </div>
         </div>
@@ -90,8 +106,8 @@
 
         <a href="/portfolio"
           class="px-3 py-2 text-sm font-semibold <%= typeof activePage !== 'undefined' && activePage === 'portfolio' ? 'text-brand-blue border-b-2 border-brand-blue' : 'text-slate-700 hover:text-brand-blue' %> transition-colors">Portfolio</a>
-        <a href="<%= typeof activePage !== 'undefined' && activePage === 'home' ? '#technologies' : '/#technologies' %>"
-          class="px-3 py-2 text-sm font-semibold text-slate-700 hover:text-brand-blue transition-colors">Technologies</a>
+        <a href="/internship"
+          class="px-3 py-2 text-sm font-semibold <%= typeof activePage !== 'undefined' && activePage === 'internship' ? 'text-brand-blue border-b-2 border-brand-blue' : 'text-slate-700 hover:text-brand-blue' %> transition-colors">Internship</a>
         <a href="/about"
           class="px-3 py-2 text-sm font-semibold <%= typeof activePage !== 'undefined' && activePage === 'about' ? 'text-brand-blue border-b-2 border-brand-blue' : 'text-slate-700 hover:text-brand-blue' %> transition-colors">About
           Us</a>
@@ -143,18 +159,26 @@
     <div class="px-4 py-1.5 font-bold text-xs uppercase text-slate-400 tracking-wider"><a href="/services"
         class="hover:text-brand-blue">Services</a></div>
     <div class="grid grid-cols-2 gap-2 pl-4">
-      <a href="/services/web-development"
-        class="block py-2 text-sm font-semibold text-slate-600 hover:text-brand-blue">Web Dev</a>
+      <a href="/services/website-design-development"
+        class="block py-2 text-sm font-semibold text-slate-600 hover:text-brand-blue">Web Dev & Design</a>
       <a href="/services/mobile-app-development"
         class="block py-2 text-sm font-semibold text-slate-600 hover:text-brand-blue">Mobile App</a>
-      <a href="/services/ui-ux-design"
-        class="block py-2 text-sm font-semibold text-slate-600 hover:text-brand-blue">UI/UX Design</a>
-      <a href="/services/cloud-solutions"
-        class="block py-2 text-sm font-semibold text-slate-600 hover:text-brand-blue">Cloud Services</a>
-      <a href="/services/digital-marketing"
+      <a href="/services/erp-crm-solutions"
+        class="block py-2 text-sm font-semibold text-slate-600 hover:text-brand-blue">ERP & CRM</a>
+      <a href="/services/saas-products"
+        class="block py-2 text-sm font-semibold text-slate-600 hover:text-brand-blue">SaaS Products</a>
+      <a href="/services/ai-machine-learning-solutions"
+        class="block py-2 text-sm font-semibold text-slate-600 hover:text-brand-blue">AI & ML Solutions</a>
+      <a href="/services/digital-marketing-services"
         class="block py-2 text-sm font-semibold text-slate-600 hover:text-brand-blue">Marketing</a>
-      <a href="/services/ai-solutions" class="block py-2 text-sm font-semibold text-slate-600 hover:text-brand-blue">AI
-        Solutions</a>
+      <a href="/services/graphic-creative-services"
+        class="block py-2 text-sm font-semibold text-slate-600 hover:text-brand-blue">Graphics/UI</a>
+      <a href="/services/cloud-devops-services"
+        class="block py-2 text-sm font-semibold text-slate-600 hover:text-brand-blue">Cloud/DevOps</a>
+      <a href="/services/cyber-security-services"
+        class="block py-2 text-sm font-semibold text-slate-600 hover:text-brand-blue">Cyber Security</a>
+      <a href="/services/web-hosting-services"
+        class="block py-2 text-sm font-semibold text-slate-600 hover:text-brand-blue">Web Hosting</a>
     </div>
 
     <!-- Mobile Solutions Section -->
@@ -174,8 +198,8 @@
 
     <a href="/portfolio"
       class="block px-4 py-2.5 text-base font-semibold <%= typeof activePage !== 'undefined' && activePage === 'portfolio' ? 'text-brand-blue bg-slate-50' : 'text-slate-700 hover:text-brand-blue hover:bg-slate-50' %> rounded-lg">Portfolio</a>
-    <a href="<%= typeof activePage !== 'undefined' && activePage === 'home' ? '#technologies' : '/#technologies' %>"
-      class="block px-4 py-2.5 text-base font-semibold text-slate-700 hover:text-brand-blue hover:bg-slate-50 rounded-lg">Technologies</a>
+    <a href="/internship"
+      class="block px-4 py-2.5 text-base font-semibold <%= typeof activePage !== 'undefined' && activePage === 'internship' ? 'text-brand-blue bg-slate-50' : 'text-slate-700 hover:text-brand-blue hover:bg-slate-50' %> rounded-lg">Internship</a>
     <a href="/about"
       class="block px-4 py-2.5 text-base font-semibold <%= typeof activePage !== 'undefined' && activePage === 'about' ? 'text-brand-blue bg-slate-50' : 'text-slate-700 hover:text-brand-blue hover:bg-slate-50' %> rounded-lg">About
       Us</a>

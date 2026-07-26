@@ -9,7 +9,7 @@
   <!-- 1. Hero / Banner Section -->
   <section class="relative py-20 bg-white overflow-hidden border-b border-slate-100">
     <!-- Blue-Purple Accent Glow Backgrounds -->
-    <div class="absolute top-0 right-0 -z-10 w-[50%] h-[500px] bg-gradient-to-b from-[#0D6EFD]/5 to-transparent rounded-full blur-3xl animate-pulse-glow"></div>
+    <div class="absolute top-0 right-0 -z-10 w-[50%] h-[500px] bg-gradient-to-b from-[#0f2d59]/5 to-transparent rounded-full blur-3xl animate-pulse-glow"></div>
     <div class="absolute bottom-0 left-0 -z-10 w-[40%] h-[400px] bg-gradient-to-t from-[#6F42C1]/5 to-transparent rounded-full blur-3xl"></div>
 
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -17,16 +17,16 @@
         
         <!-- Hero Content (Left) -->
         <div class="lg:col-span-7 space-y-6 text-left">
-          <span class="inline-flex items-center space-x-2 bg-gradient-to-r from-[#0D6EFD]/10 to-[#6F42C1]/10 px-3.5 py-1.5 rounded-full text-xs font-bold text-[#0D6EFD] tracking-wide font-outfit">
+          <span class="inline-flex items-center space-x-2 bg-gradient-to-r from-[#0f2d59]/10 to-[#6F42C1]/10 px-3.5 py-1.5 rounded-full text-xs font-bold text-[#0f2d59] tracking-wide font-outfit">
             <span>Enterprise Solutions</span>
             <span class="text-slate-300">•</span>
             <span><%= page.cityName %> Regional Hub</span>
           </span>
 
           <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight font-outfit">
-            <%= page.titleName %> Company in <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#0D6EFD] to-[#6F42C1]"><%= page.cityName %></span>
+            <%= page.titleName %> Company in <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#0f2d59] to-[#6F42C1]"><%= page.cityName %></span>
           </h1>
-          <div class="w-16 h-1 bg-gradient-to-r from-[#0D6EFD] to-[#6F42C1] rounded"></div>
+          <div class="w-16 h-1 bg-gradient-to-r from-[#0f2d59] to-[#6F42C1] rounded"></div>
           
           <p class="text-slate-500 text-sm sm:text-base leading-relaxed font-semibold">
             <%= page.introText %>
@@ -46,7 +46,7 @@
 
           <!-- Dual CTA Buttons -->
           <div class="flex flex-col sm:flex-row items-center gap-4 pt-2">
-            <a href="/contact" class="flex items-center justify-center space-x-2 bg-[#0D6EFD] hover:bg-[#0D6EFD]/95 text-white text-base font-semibold px-7 py-3.5 rounded-lg transition-all duration-300 hover:shadow-lg hover:shadow-[#0D6EFD]/20 group w-full sm:w-auto">
+            <a href="/contact" class="flex items-center justify-center space-x-2 bg-[#0f2d59] hover:bg-[#0f2d59]/95 text-white text-base font-semibold px-7 py-3.5 rounded-lg transition-all duration-300 hover:shadow-lg hover:shadow-[#0f2d59]/20 group w-full sm:w-auto">
               <span>Get Free Consultation</span>
               <span class="flex items-center justify-center bg-white/10 w-5 h-5 rounded-full text-white transition-transform duration-300 group-hover:translate-x-1">
                 <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
@@ -67,9 +67,23 @@
 
         <!-- Hero Illustration (Right) -->
         <div class="lg:col-span-5 relative">
-          <div class="absolute -inset-1 bg-gradient-to-r from-[#0D6EFD] to-[#6F42C1] rounded-3xl blur opacity-20 -z-10 group-hover:opacity-30 transition duration-1000"></div>
+          <div class="absolute -inset-1 bg-gradient-to-r from-[#0f2d59] to-[#6F42C1] rounded-3xl blur opacity-20 -z-10 group-hover:opacity-30 transition duration-1000"></div>
           <div class="bg-white rounded-3xl border border-slate-200/60 p-2 shadow-premium overflow-hidden aspect-[1.6/1]">
-            <img src="/images/crm_dashboard.png" alt="<%= page.serviceName %> Dashboard Mockup" class="w-full h-full object-cover rounded-2xl" decoding="async">
+            <%
+              let serviceImage = "/images/service_web_dev.png";
+              if (page.serviceKey === 'ai') {
+                serviceImage = "/images/service_ai.png";
+              } else if (page.serviceKey === 'mobile') {
+                serviceImage = "/images/service_mobile_dev.png";
+              } else if (page.serviceKey === 'crm') {
+                serviceImage = "/images/crm_dashboard.png";
+              } else if (page.serviceKey === 'erp') {
+                serviceImage = "/images/inventory_warehouse.png";
+              } else if (page.serviceKey === 'saas') {
+                serviceImage = "/images/service_cloud.png";
+              }
+            %>
+            <img src="<%= serviceImage %>" alt="<%= page.serviceName %> Dashboard Mockup" class="w-full h-full object-cover rounded-2xl" decoding="async">
           </div>
         </div>
 
@@ -83,9 +97,9 @@
       
       <!-- Section Header -->
       <div class="text-center max-w-3xl mx-auto space-y-4">
-        <span class="text-xs font-bold uppercase tracking-widest text-[#0D6EFD] block">LOCAL CHALLENGES</span>
+        <span class="text-xs font-bold uppercase tracking-widest text-[#0f2d59] block">LOCAL CHALLENGES</span>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 font-outfit">Resolving Operational Obstacles in <%= page.cityName %></h2>
-        <div class="w-12 h-1 bg-gradient-to-r from-[#0D6EFD] to-[#6F42C1] rounded mx-auto"></div>
+        <div class="w-12 h-1 bg-gradient-to-r from-[#0f2d59] to-[#6F42C1] rounded mx-auto"></div>
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center max-w-6xl mx-auto">
@@ -101,7 +115,7 @@
         <div class="lg:col-span-6 grid grid-cols-1 gap-4 font-semibold text-slate-700">
           <% page.reasons.forEach((reason, idx) => { %>
             <div class="flex items-start space-x-3.5 bg-slate-50 border border-slate-200/70 p-5 rounded-2xl">
-              <span class="flex-shrink-0 w-6 h-6 rounded-full bg-[#0D6EFD]/10 text-[#0D6EFD] flex items-center justify-center text-xs font-bold">
+              <span class="flex-shrink-0 w-6 h-6 rounded-full bg-[#0f2d59]/10 text-[#0f2d59] flex items-center justify-center text-xs font-bold">
                 <%= idx + 1 %>
               </span>
               <p class="text-xs sm:text-sm leading-relaxed"><%= reason %></p>
@@ -121,17 +135,17 @@
       <div class="text-center max-w-3xl mx-auto space-y-4">
         <span class="text-xs font-bold uppercase tracking-widest text-[#6F42C1] block">ENGINEERING CORE</span>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 font-outfit">Premium Product Capabilities</h2>
-        <div class="w-12 h-1 bg-gradient-to-r from-[#0D6EFD] to-[#6F42C1] rounded mx-auto"></div>
+        <div class="w-12 h-1 bg-gradient-to-r from-[#0f2d59] to-[#6F42C1] rounded mx-auto"></div>
       </div>
 
       <!-- Feature grid -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
         <% page.features.forEach((feat, idx) => { %>
-          <div class="bg-white rounded-2xl p-7 border border-slate-200/60 shadow-sm flex flex-col justify-between hover:-translate-y-1 hover:shadow-md hover:border-[#0D6EFD]/25 transition-all duration-300 group">
+          <div class="bg-white rounded-2xl p-7 border border-slate-200/60 shadow-sm flex flex-col justify-between hover:-translate-y-1 hover:shadow-md hover:border-[#0f2d59]/25 transition-all duration-300 group">
             <div class="space-y-4">
               <!-- Icon Container -->
-              <span class="w-11 h-11 rounded-xl bg-[#0D6EFD]/10 text-[#0D6EFD] flex items-center justify-center font-bold text-lg group-hover:scale-105 transition-transform">
-                <svg class="w-5 h-5 text-[#0D6EFD]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <span class="w-11 h-11 rounded-xl bg-[#0f2d59]/10 text-[#0f2d59] flex items-center justify-center font-bold text-lg group-hover:scale-105 transition-transform">
+                <svg class="w-5 h-5 text-[#0f2d59]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
                 </svg>
               </span>
@@ -152,15 +166,15 @@
       
       <!-- Section Header -->
       <div class="text-center max-w-3xl mx-auto space-y-4">
-        <span class="text-xs font-bold uppercase tracking-widest text-[#0D6EFD] block">OFFICE SPECS & TECH</span>
+        <span class="text-xs font-bold uppercase tracking-widest text-[#0f2d59] block">OFFICE SPECS & TECH</span>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 font-outfit">Specialized Technology Architecture</h2>
-        <div class="w-12 h-1 bg-gradient-to-r from-[#0D6EFD] to-[#6F42C1] rounded mx-auto"></div>
+        <div class="w-12 h-1 bg-gradient-to-r from-[#0f2d59] to-[#6F42C1] rounded mx-auto"></div>
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-5xl mx-auto items-center">
         <!-- Tech Badges -->
         <div class="bg-slate-50 border border-slate-200 p-8 rounded-3xl space-y-6">
-          <h3 class="text-xl font-bold text-slate-900 font-outfit border-l-4 border-[#0D6EFD] pl-3.5">Languages & Frameworks</h3>
+          <h3 class="text-xl font-bold text-slate-900 font-outfit border-l-4 border-[#0f2d59] pl-3.5">Languages & Frameworks</h3>
           <div class="flex flex-wrap gap-2 pt-2">
             <% page.techStack.forEach(tech => { %>
               <span class="text-xs font-bold text-slate-600 bg-white border border-slate-200 rounded-lg px-3.5 py-1.5"><%= tech %></span>
@@ -195,7 +209,7 @@
       <div class="text-center max-w-3xl mx-auto space-y-4">
         <span class="text-xs font-bold uppercase tracking-widest text-[#6F42C1] block">FAQ GUIDE</span>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 font-outfit">Frequently Asked Questions</h2>
-        <div class="w-12 h-1 bg-gradient-to-r from-[#0D6EFD] to-[#6F42C1] rounded mx-auto"></div>
+        <div class="w-12 h-1 bg-gradient-to-r from-[#0f2d59] to-[#6F42C1] rounded mx-auto"></div>
       </div>
 
       <!-- Accordion FAQs elements -->
@@ -229,7 +243,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <!-- Rounded gradient banner box -->
-      <div class="bg-gradient-to-r from-[#0D6EFD] to-[#6F42C1] rounded-2xl p-8 sm:p-12 lg:px-16 lg:py-10 text-white relative overflow-hidden shadow-xl flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+      <div class="bg-gradient-to-r from-[#0f2d59] to-[#6F42C1] rounded-2xl p-8 sm:p-12 lg:px-16 lg:py-10 text-white relative overflow-hidden shadow-xl flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
         <!-- Glowing abstract overlay circles -->
         <div class="absolute -top-12 -left-12 w-48 h-48 bg-white/10 rounded-full blur-2xl"></div>
         <div class="absolute -bottom-16 -right-16 w-64 h-64 bg-white/10 rounded-full blur-2xl"></div>
@@ -245,7 +259,7 @@
               Ready to Partner in <%= page.cityName %>?
             </h2>
             <p class="text-white/95 text-xs sm:text-sm font-semibold max-w-xl">
-              Let's discuss how ZYNITH's personalized software engineering and local DevOps setups can scale your systems seamlessly.
+              Let's discuss how PROFUTURE's personalized software engineering and local DevOps setups can scale your systems seamlessly.
             </p>
           </div>
         </div>
@@ -299,11 +313,11 @@
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "@id": "<%= currentUrl %>#local-service",
-    "name": "<%= page.titleName %> in <%= page.cityName %> | ZYNITH Technologies",
+    "name": "<%= page.titleName %> in <%= page.cityName %> | Profuture Technologies",
     "url": "<%= currentUrl %>",
     "telephone": "<%= page.phone %>",
     "priceRange": "$$$",
-    "image": "https://zynithtechnologies.com/images/logo.png",
+    "image": "https://profuturetechnologies.in/images/logo.png",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "<%= page.address %>",
@@ -328,7 +342,7 @@
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://zynithtechnologies.com"
+        "item": "https://profuturetechnologies.in"
       },
       {
         "@type": "ListItem",

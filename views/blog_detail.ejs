@@ -9,20 +9,20 @@
   <!-- 1. Article Hero Banner -->
   <section class="relative py-16 md:py-24 bg-white overflow-hidden border-b border-slate-100">
     <!-- Ambient backgrounds -->
-    <div class="absolute top-0 right-0 -z-10 w-[50%] h-[400px] bg-gradient-to-b from-[#0D6EFD]/5 to-transparent rounded-full blur-3xl"></div>
+    <div class="absolute top-0 right-0 -z-10 w-[50%] h-[400px] bg-gradient-to-b from-[#0f2d59]/5 to-transparent rounded-full blur-3xl"></div>
     <div class="absolute bottom-0 left-0 -z-10 w-[40%] h-[300px] bg-gradient-to-t from-[#6F42C1]/5 to-transparent rounded-full blur-3xl"></div>
 
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 text-left">
       <!-- Breadcrumbs -->
       <nav class="flex items-center space-x-2 text-xs font-bold font-outfit text-slate-400">
-        <a href="/" class="hover:text-[#0D6EFD] transition-colors">Home</a>
+        <a href="/" class="hover:text-[#0f2d59] transition-colors">Home</a>
         <span>/</span>
-        <a href="/blog" class="hover:text-[#0D6EFD] transition-colors">Blog</a>
+        <a href="/blog" class="hover:text-[#0f2d59] transition-colors">Blog</a>
         <span>/</span>
-        <span class="text-[#0D6EFD] truncate"><%= blog.title %></span>
+        <span class="text-[#0f2d59] truncate"><%= blog.title %></span>
       </nav>
 
-      <span class="inline-flex items-center space-x-2 bg-[#0D6EFD]/10 px-3.5 py-1.5 rounded-full text-xs font-bold text-[#0D6EFD] tracking-wide font-outfit">
+      <span class="inline-flex items-center space-x-2 bg-[#0f2d59]/10 px-3.5 py-1.5 rounded-full text-xs font-bold text-[#0f2d59] tracking-wide font-outfit">
         <%= blog.category %>
       </span>
 
@@ -60,7 +60,7 @@
         
         <!-- Article Body Column (Left) -->
         <main class="lg:col-span-8 bg-white border border-slate-200/60 p-6 sm:p-10 rounded-3xl shadow-sm space-y-6">
-          <article class="prose prose-slate max-w-none font-semibold text-slate-600 leading-relaxed text-sm sm:text-base prose-headings:font-outfit prose-headings:text-slate-900 prose-headings:font-bold prose-h3:text-lg sm:prose-h3:text-xl prose-h3:border-l-4 prose-h3:border-[#0D6EFD] prose-h3:pl-3.5 prose-a:text-[#0D6EFD] prose-a:no-underline hover:prose-a:underline">
+          <article class="prose prose-slate max-w-none font-semibold text-slate-600 leading-relaxed text-sm sm:text-base prose-headings:font-outfit prose-headings:text-slate-900 prose-headings:font-bold prose-h3:text-lg sm:prose-h3:text-xl prose-h3:border-l-4 prose-h3:border-[#0f2d59] prose-h3:pl-3.5 prose-a:text-[#0f2d59] prose-a:no-underline hover:prose-a:underline">
             <%- blog.content %>
           </article>
         </main>
@@ -69,12 +69,12 @@
         <aside class="lg:col-span-4 space-y-8">
           
           <!-- Category / Dynamic CTA Card -->
-          <div class="bg-gradient-to-br from-[#0D6EFD] to-[#6F42C1] rounded-3xl p-7 text-white relative overflow-hidden shadow-xl">
+          <div class="bg-gradient-to-br from-[#0f2d59] to-[#6F42C1] rounded-3xl p-7 text-white relative overflow-hidden shadow-xl">
             <div class="absolute -top-12 -left-12 w-32 h-32 bg-white/10 rounded-full blur-2xl"></div>
             <div class="absolute -bottom-16 -right-16 w-44 h-44 bg-white/10 rounded-full blur-2xl"></div>
             
             <div class="relative space-y-4">
-              <span class="text-[10px] font-bold uppercase tracking-widest text-white/80 block">ZYNITH PARTNERSHIP</span>
+              <span class="text-[10px] font-bold uppercase tracking-widest text-white/80 block">PROFUTURE PARTNERSHIP</span>
               <h3 class="text-xl font-bold font-outfit leading-tight text-white">Need Custom Software Support?</h3>
               <p class="text-white/90 text-xs leading-relaxed font-semibold">
                 Talk to our chief technical architects for a free consultation on building high-performance systems.
@@ -96,8 +96,8 @@
             <div class="space-y-4">
               <% allBlogs.filter(b => b.slug !== blog.slug).slice(0, 3).forEach(rel => { %>
                 <div class="flex flex-col space-y-1.5">
-                  <span class="text-[10px] font-bold text-[#0D6EFD] uppercase tracking-wider block"><%= rel.category %></span>
-                  <h4 class="text-sm font-bold text-slate-800 leading-snug hover:text-[#0D6EFD] transition-colors font-outfit">
+                  <span class="text-[10px] font-bold text-[#0f2d59] uppercase tracking-wider block"><%= rel.category %></span>
+                  <h4 class="text-sm font-bold text-slate-800 leading-snug hover:text-[#0f2d59] transition-colors font-outfit">
                     <a href="/blog/<%= rel.slug %>"><%= rel.title %></a>
                   </h4>
                   <span class="text-[10px] text-slate-400 font-bold block"><%= rel.date %></span>
@@ -127,7 +127,7 @@
     },
     "headline": "<%= blog.title %>",
     "description": "<%= blog.summary %>",
-    "image": "https://zynithtechnologies.com/images/logo.png",
+    "image": "https://profuturetechnologies.in/images/logo.png",
     "author": {
       "@type": "Person",
       "name": "<%= blog.author.name %>",
@@ -135,10 +135,10 @@
     },
     "publisher": {
       "@type": "Organization",
-      "name": "ZYNITH Technologies",
+      "name": "Profuture Technologies",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://zynithtechnologies.com/images/logo.png"
+        "url": "https://profuturetechnologies.in/images/logo.png"
       }
     },
     "datePublished": "<%= blog.date %>"
@@ -154,13 +154,13 @@
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://zynithtechnologies.com"
+        "item": "https://profuturetechnologies.in"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Blog Insights",
-        "item": "https://zynithtechnologies.com/blog"
+        "item": "https://profuturetechnologies.in/blog"
       },
       {
         "@type": "ListItem",

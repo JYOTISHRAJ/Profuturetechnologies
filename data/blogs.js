@@ -8,11 +8,11 @@ const blogsData = [
     "author": {
       "name": "Ravi Kumar",
       "role": "Chief Technology Architect",
-      "avatar": "/images/avatar_ravi_1780140125873.png"
+      "avatar": "/images/avatar_ravi.png"
     },
     "summary": "Discover the engineering methodologies, vector search architectures, and retrieval models needed to fine-tune Large Language Models for secure, high-throughput enterprise SaaS applications.",
-    "metaTitle": "Fine-Tuning LLMs for Enterprise SaaS | ZYNITH Technologies",
-    "metaDescription": "Learn how to fine-tune LLMs, design vector indexes, and deploy secure RAG networks for enterprise SaaS platforms from ZYNITH's Chief Technology Architect.",
+    "metaTitle": "Fine-Tuning LLMs for Enterprise SaaS | Profuture Technologies",
+    "metaDescription": "Learn how to fine-tune LLMs, design vector indexes, and deploy secure RAG networks for enterprise SaaS platforms from PROFUTURE's Chief Technology Architect.",
     "metaKeywords": "llm fine tuning, enterprise AI, vector database search, generative AI agent, RAG architecture, SaaS development, best AI company jaipur",
     "content": `<h3>Introduction to Enterprise Cognitive Systems</h3>
     <p>As corporate workforces migrate toward autonomous digital processes, generic artificial intelligence setups are proving insufficient. To deliver real strategic advantage, enterprise SaaS platforms must adapt to complex corporate terminologies, proprietary workflows, and strict privacy boundaries. Fine-tuning Large Language Models (LLMs) allows companies to embed custom business intelligence directly into their software tools.</p>
@@ -37,7 +37,7 @@ const blogsData = [
     <h3>3. Security Gates & Compliance Standards</h3>
     <p>When building AI systems for financial or medical software, security is paramount. We build triple-layered validation gates:
     First, input sanitization checks for prompt injection attempts. Second, isolated VPC database subnetworks process vectors securely. Third, output parser filters verify that AI responses never include confidential structural database columns.</p>
-    <p>Partnering with ZYNITH Technologies ensures that your AI agents remain secure, compliant, and optimized for maximum speed. Learn more about our custom <a href="/services/ai">AI Development Services</a> or view our <a href="/portfolio">Portfolio</a>.</p>`
+    <p>Partnering with Profuture Technologies ensures that your AI agents remain secure, compliant, and optimized for maximum speed. Learn more about our custom <a href="/services/ai">AI Development Services</a> or view our <a href="/portfolio">Portfolio</a>.</p>`
   },
   {
     "slug": "traditional-erp-failures-logistics",
@@ -48,10 +48,10 @@ const blogsData = [
     "author": {
       "name": "Sandeep Sharma",
       "role": "Lead Systems Architect",
-      "avatar": "/images/avatar_sandeep_1780140599413.png"
+      "avatar": "/images/avatar_sandeep.png"
     },
     "summary": "Understand the database bottlenecks, synchronization failures, and route calculation limitations that cause generic ERP platforms to break down under modern logistics complexity.",
-    "metaTitle": "Why Generic ERP Systems Fail in Logistics | ZYNITH Technologies",
+    "metaTitle": "Why Generic ERP Systems Fail in Logistics | Profuture Technologies",
     "metaDescription": "Discover the architectural flaws of traditional ERPs in logistics and how custom, offline-first database systems solve supply chain bottlenecks.",
     "metaKeywords": "logistics ERP software, supply chain ERP, warehouse inventory management, fleet routing bottleneck, custom ERP jaipur, best software agency",
     "content": `<h3>The Logistics Scale Problem</h3>
@@ -81,10 +81,10 @@ const blogsData = [
     "author": {
       "name": "Priya Patel",
       "role": "Frontend Engineering Lead",
-      "avatar": "/images/avatar_priya_1780140621631.png"
+      "avatar": "/images/avatar_priya.png"
     },
     "summary": "A deep dive into server-side rendering setups, dynamic bundle splitting, CSS critical paths, and image optimization strategies to score 98+ on Core Web Vitals audits.",
-    "metaTitle": "Optimizing Next.js for Sub-Second Mobile FCP | ZYNITH Technologies",
+    "metaTitle": "Optimizing Next.js for Sub-Second Mobile FCP | Profuture Technologies",
     "metaDescription": "Learn frontend optimization secrets to achieve sub-second FCP and LCP scores for Next.js web applications on 3G and 4G mobile networks.",
     "metaKeywords": "nextjs optimization, Core Web Vitals, speed optimization, first contentful paint, bundle splitting, React performance, web developers jaipur",
     "content": `<h3>Performance is a Business Metric</h3>
@@ -107,7 +107,7 @@ const blogsData = [
     
     <h3>3. Next-Gen Image Compression</h3>
     <p>Unoptimized images are a major performance bottleneck. We leverage Next.js's built-in image optimization components to automatically convert images to next-gen formats (WebP, AVIF) and serve appropriately sized assets based on the user's device screen resolution.</p>
-    <p>Optimize your corporate websites with ZYNITH's top-tier <a href="/services/web">Web Development Solutions</a> or view our <a href="/portfolio">Portfolio</a>.</p>`
+    <p>Optimize your corporate websites with PROFUTURE's top-tier <a href="/services/web">Web Development Solutions</a> or view our <a href="/portfolio">Portfolio</a>.</p>`
   }
 ];
 

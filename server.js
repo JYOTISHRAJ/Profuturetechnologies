@@ -58,7 +58,7 @@ app.get('/robots.txt', (req, res) => {
 Allow: /
 Disallow: /search
 
-Sitemap: https://zynithtechnologies.com/sitemap.xml
+Sitemap: https://profuturetechnologies.in/sitemap.xml
 `);
 });
 
@@ -71,7 +71,7 @@ app.get('/sitemap.xml', (req, res) => {
 
   const addUrl = (loc, priority, changefreq = 'weekly') => {
     xml += '  <url>\n';
-    xml += `    <loc>https://zynithtechnologies.com${loc}</loc>\n`;
+    xml += `    <loc>https://profuturetechnologies.in${loc}</loc>\n`;
     xml += `    <changefreq>${changefreq}</changefreq>\n`;
     xml += `    <priority>${priority}</priority>\n`;
     xml += '  </url>\n';
@@ -85,7 +85,7 @@ app.get('/sitemap.xml', (req, res) => {
   addUrl('/portfolio', '0.9');
   addUrl('/blog', '0.8', 'daily');
   addUrl('/leadership', '0.7');
-  addUrl('/technologies', '0.7');
+  addUrl('/internship', '0.7');
   addUrl('/process', '0.7');
   addUrl('/trust-signals', '0.7');
 
@@ -130,17 +130,18 @@ app.get('/sitemap.xml', (req, res) => {
 // Main Route
 app.get('/', (req, res) => {
   res.render('index', {
-    title: 'Zynith Technologies | Transforming Ideas Into Scalable Digital Solutions',
-    companyName: 'ZYNITH TECHNOLOGIES',
-    activePage: 'home'
+    title: 'Profuture Technologies | Transforming Ideas Into Scalable Digital Solutions',
+    companyName: 'PROFUTURE TECHNOLOGIES',
+    activePage: 'home',
+    services: services
   });
 });
 
 // About Us Route
 app.get('/about', (req, res) => {
   res.render('about', {
-    title: 'About Zynith Technologies | Who We Are & Our Journey',
-    companyName: 'ZYNITH TECHNOLOGIES',
+    title: 'About Profuture Technologies | Who We Are & Our Journey',
+    companyName: 'PROFUTURE TECHNOLOGIES',
     activePage: 'about'
   });
 });
@@ -148,8 +149,8 @@ app.get('/about', (req, res) => {
 // Contact Us Route
 app.get('/contact', (req, res) => {
   res.render('contact', {
-    title: 'Contact Us | Zynith Technologies | Let\'s Build Something Amazing Together',
-    companyName: 'ZYNITH TECHNOLOGIES',
+    title: 'Contact Us | Profuture Technologies | Let\'s Build Something Amazing Together',
+    companyName: 'PROFUTURE TECHNOLOGIES',
     activePage: 'contact'
   });
 });
@@ -157,8 +158,8 @@ app.get('/contact', (req, res) => {
 // Portfolio Route
 app.get('/portfolio', (req, res) => {
   res.render('portfolio', {
-    title: 'Portfolio | Zynith Technologies | Explore Our Digital Masterpieces',
-    companyName: 'ZYNITH TECHNOLOGIES',
+    title: 'Portfolio | Profuture Technologies | Explore Our Digital Masterpieces',
+    companyName: 'PROFUTURE TECHNOLOGIES',
     activePage: 'portfolio',
     projects: projects
   });
@@ -171,8 +172,8 @@ app.get('/portfolio/:projectId', (req, res) => {
     return res.status(404).send('Project Not Found');
   }
   res.render('solution_detail', {
-    title: `${project.name} | Zynith Technologies Solutions`,
-    companyName: 'ZYNITH TECHNOLOGIES',
+    title: `${project.name} | Profuture Technologies Solutions`,
+    companyName: 'PROFUTURE TECHNOLOGIES',
     activePage: 'portfolio',
     project: project,
     allProjects: projects
@@ -182,8 +183,8 @@ app.get('/portfolio/:projectId', (req, res) => {
 // Services Listing Route
 app.get('/services', (req, res) => {
   res.render('services', {
-    title: 'Enterprise Services | ZYNITH Technologies',
-    companyName: 'ZYNITH TECHNOLOGIES',
+    title: 'Enterprise Services | Profuture Technologies',
+    companyName: 'PROFUTURE TECHNOLOGIES',
     activePage: 'services',
     services: services
   });
@@ -196,8 +197,8 @@ app.get('/services/:serviceId', (req, res) => {
     return res.status(404).send('Service Not Found');
   }
   res.render('service_detail', {
-    title: `${service.heroTitle} | ZYNITH Technologies`,
-    companyName: 'ZYNITH TECHNOLOGIES',
+    title: `${service.heroTitle} | Profuture Technologies`,
+    companyName: 'PROFUTURE TECHNOLOGIES',
     activePage: 'services',
     service: service,
     allProjects: projects
@@ -211,8 +212,8 @@ app.get('/services/:serviceId', (req, res) => {
 // 1. Blog Cluster Routes
 app.get('/blog', (req, res) => {
   res.render('blog_list', {
-    title: 'Enterprise Engineering Blog | ZYNITH Technologies',
-    companyName: 'ZYNITH TECHNOLOGIES',
+    title: 'Enterprise Engineering Blog | Profuture Technologies',
+    companyName: 'PROFUTURE TECHNOLOGIES',
     activePage: 'blog',
     blogs: blogs
   });
@@ -227,7 +228,7 @@ app.get('/blog/:slug', (req, res) => {
     title: blog.metaTitle,
     description: blog.metaDescription,
     keywords: blog.metaKeywords,
-    companyName: 'ZYNITH TECHNOLOGIES',
+    companyName: 'PROFUTURE TECHNOLOGIES',
     activePage: 'blog',
     blog: blog,
     allBlogs: blogs
@@ -237,26 +238,30 @@ app.get('/blog/:slug', (req, res) => {
 // 2. EEAT Domination Routes
 app.get('/leadership', (req, res) => {
   res.render('eeat_page', {
-    title: 'Executive Leadership & Technical Architects | ZYNITH Technologies',
-    companyName: 'ZYNITH TECHNOLOGIES',
+    title: 'Executive Leadership & Technical Architects | Profuture Technologies',
+    companyName: 'PROFUTURE TECHNOLOGIES',
     activePage: 'about',
     type: 'leadership'
   });
 });
 
+// Redirect legacy /technologies URL to new /internship page
 app.get('/technologies', (req, res) => {
-  res.render('eeat_page', {
-    title: 'Enterprise Technology Stack Index | ZYNITH Technologies',
-    companyName: 'ZYNITH TECHNOLOGIES',
-    activePage: 'about',
-    type: 'technologies'
+  res.redirect(301, '/internship');
+});
+
+app.get('/internship', (req, res) => {
+  res.render('internship', {
+    title: 'Internship Program | Profuture Technologies',
+    companyName: 'PROFUTURE TECHNOLOGIES',
+    activePage: 'internship'
   });
 });
 
 app.get('/process', (req, res) => {
   res.render('eeat_page', {
-    title: 'Proven 7-Step Software Engineering Process | ZYNITH Technologies',
-    companyName: 'ZYNITH TECHNOLOGIES',
+    title: 'Proven 7-Step Software Engineering Process | Profuture Technologies',
+    companyName: 'PROFUTURE TECHNOLOGIES',
     activePage: 'about',
     type: 'process'
   });
@@ -264,8 +269,8 @@ app.get('/process', (req, res) => {
 
 app.get('/trust-signals', (req, res) => {
   res.render('eeat_page', {
-    title: 'Compliance, Certifications & SLA Security Trust | ZYNITH Technologies',
-    companyName: 'ZYNITH TECHNOLOGIES',
+    title: 'Compliance, Certifications & SLA Security Trust | Profuture Technologies',
+    companyName: 'PROFUTURE TECHNOLOGIES',
     activePage: 'about',
     type: 'trust-signals'
   });
@@ -278,8 +283,8 @@ app.get('/case-studies/:projectId', (req, res) => {
     return res.status(404).send('Project Not Found');
   }
   res.render('solution_detail', {
-    title: `${project.name} Case Study | ZYNITH Technologies`,
-    companyName: 'ZYNITH TECHNOLOGIES',
+    title: `${project.name} Case Study | Profuture Technologies`,
+    companyName: 'PROFUTURE TECHNOLOGIES',
     activePage: 'portfolio',
     project: project,
     allProjects: projects
@@ -301,8 +306,8 @@ app.get('/tools/:toolId', (req, res) => {
   }
 
   res.render('calculator', {
-    title: `${calcTitle} | Interactive SEO Tools | ZYNITH Technologies`,
-    companyName: 'ZYNITH TECHNOLOGIES',
+    title: `${calcTitle} | Interactive SEO Tools | Profuture Technologies`,
+    companyName: 'PROFUTURE TECHNOLOGIES',
     activePage: 'portfolio',
     calculatorId: toolId,
     calcTitle: calcTitle
@@ -321,7 +326,7 @@ app.get('/software-development-:industry', (req, res) => {
     title: industry.metaTitle,
     description: industry.metaDescription,
     keywords: industry.metaKeywords,
-    companyName: 'ZYNITH TECHNOLOGIES',
+    companyName: 'PROFUTURE TECHNOLOGIES',
     activePage: 'services',
     industry: industry
   });
@@ -341,7 +346,7 @@ app.get('/:serviceId-development-company-:cityId', (req, res) => {
     title: pageData.metaTitle,
     description: pageData.metaDescription,
     keywords: pageData.metaKeywords,
-    companyName: 'ZYNITH TECHNOLOGIES',
+    companyName: 'PROFUTURE TECHNOLOGIES',
     activePage: 'services',
     page: pageData
   });
@@ -382,9 +387,9 @@ app.post('/send-message', async (req, res) => {
     from: `"${name}" <${process.env.SMTP_USER || 'pandeyhritik897w@gmail.com'}>`,
     to: 'pandeyhritik897w@gmail.com',
     replyTo: email,
-    subject: `New Message from ${name} via Zynith Technologies`,
+    subject: `New Message from ${name} via Profuture Technologies`,
     text: `
-You have received a new contact message from Zynith Technologies:
+You have received a new contact message from Profuture Technologies:
 
 Name: ${name}
 Email: ${email}
@@ -396,7 +401,7 @@ ${message}
     `,
     html: `
       <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #334155; max-width: 600px; margin: 0 auto; border: 1px solid #e2e8f0; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);">
-        <div style="background: linear-gradient(135deg, #0d5ca4, #009e49); padding: 24px; text-align: center; color: white;">
+        <div style="background: linear-gradient(135deg, #0f2d59, #ffb700); padding: 24px; text-align: center; color: white;">
           <h2 style="margin: 0; font-size: 22px; font-weight: 800; letter-spacing: 0.5px;">New Lead / Contact Inquiry</h2>
           <p style="margin: 6px 0 0 0; opacity: 0.9; font-size: 13px; font-weight: 500;">Submitted via website contact form</p>
         </div>
@@ -408,7 +413,7 @@ ${message}
             </tr>
             <tr>
               <td style="padding: 10px 0; font-weight: 700; border-bottom: 1px solid #f1f5f9; color: #64748b; font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px;">Email</td>
-              <td style="padding: 10px 0; border-bottom: 1px solid #f1f5f9; font-size: 14px;"><a href="mailto:${email}" style="color: #0d5ca4; text-decoration: none; font-weight: 600;">${email}</a></td>
+              <td style="padding: 10px 0; border-bottom: 1px solid #f1f5f9; font-size: 14px;"><a href="mailto:${email}" style="color: #0f2d59; text-decoration: none; font-weight: 600;">${email}</a></td>
             </tr>
             <tr>
               <td style="padding: 10px 0; font-weight: 700; border-bottom: 1px solid #f1f5f9; color: #64748b; font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px;">Phone</td>
@@ -421,11 +426,11 @@ ${message}
           </table>
           <div>
             <h4 style="margin: 0 0 10px 0; color: #475569; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Message Details</h4>
-            <div style="background-color: #f8fafc; padding: 18px; border-radius: 10px; border-left: 4px solid #009e49; color: #1e293b; font-size: 14px; line-height: 1.6; white-space: pre-wrap; font-style: italic;">${message}</div>
+            <div style="background-color: #f8fafc; padding: 18px; border-radius: 10px; border-left: 4px solid #ffb700; color: #1e293b; font-size: 14px; line-height: 1.6; white-space: pre-wrap; font-style: italic;">${message}</div>
           </div>
         </div>
         <div style="background-color: #f8fafc; padding: 16px; text-align: center; font-size: 11px; color: #94a3b8; border-top: 1px solid #f1f5f9; font-weight: 500;">
-          Zynith Technologies &bull; Automated Portal Notification
+          Profuture Technologies &bull; Automated Portal Notification
         </div>
       </div>
     `

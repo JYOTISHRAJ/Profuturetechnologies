@@ -1,7 +1,7 @@
 {
   "name": "zynith-technologies-clone",
   "version": "1.0.0",
-  "description": "An exact responsive clone of Zynith Technologies built with Node.js, Express, EJS, and Tailwind CSS.",
+  "description": "An exact responsive clone of Profuture Technologies built with Node.js, Express, EJS, and Tailwind CSS.",
   "main": "server.js",
   "scripts": {
     "build:css": "tailwindcss -i ./src/input.css -o ./public/css/style.css --minify",

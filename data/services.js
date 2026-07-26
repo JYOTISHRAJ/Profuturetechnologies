@@ -1,24 +1,25 @@
 const services = [
   {
-    "id": "web-development",
-    "name": "Web Development",
-    "heroTitle": "Custom Web Development Services",
-    "description": "Build scalable, secure, and high-performance websites and web applications tailored to your business goals.",
+    "id": "website-design-development",
+    "name": "Website Design & Development",
+    "heroTitle": "Custom Website Design & Development Services",
+    "description": "Create responsive, secure, and user-friendly websites tailored to your business needs, including Corporate, E-Commerce, and custom Web Applications.",
     "heroImage": "/images/service_web_dev.png",
     "about": {
-      "what": "Custom Web Development is the process of planning, designing, coding, and maintaining robust web applications customized specifically to your enterprise workflows. Rather than using generic templates, ZYNITH Technologies engineers bespoke web solutions that scale dynamically with your brand.",
-      "why": "Modern businesses need sub-second page loads, modular database scaling, high accessibility compliance, and secure API gateways to prevent transaction dropouts, capture leads, and outpace market competitors.",
-      "how": "ZYNITH delivers custom web engineering through state-of-the-art architectures. We construct responsive Next.js frontends, modular server engines, microservices arrays, and secure cloud pipelines ensuring 99.99% system availability."
+      "what": "Custom Website Design and Development involves building responsive, highly functional, and user-centric websites tailored specifically to your company's workflows. Rather than using generic templates, Profuture Technologies engineers bespoke digital solutions that scale with your brand.",
+      "why": "Modern businesses require sub-second loading speeds, responsive layouts across all viewports, search engine crawlability, and secure payment pathways to successfully capture leads and convert users.",
+      "how": "PROFUTURE delivers premium web engineering through modern technologies. We build responsive Next.js and React frontends, robust PHP/Laravel or Node.js server engines, and deploy to secure AWS cloud hosts ensuring 99.9% availability."
     },
     "services": [
       "Corporate Websites",
-      "Business Portals",
-      "SaaS Applications",
-      "ERP Systems",
-      "CRM Solutions",
+      "Business Websites",
       "E-Commerce Platforms",
-      "Admin Dashboards",
-      "Progressive Web Apps"
+      "School & College Websites",
+      "Hospital Websites",
+      "Real Estate Websites",
+      "News Portals",
+      "Job Portals",
+      "Custom Web Applications"
     ],
     "features": [
       {
@@ -30,12 +31,12 @@ const services = [
         "desc": "Seamless REST/GraphQL connections bridging central databases with external payment and ERP systems."
       },
       {
-        "title": "Progressive Web Apps",
-        "desc": "Offline-capable mobile-responsive applications delivering app-like experiences inside standard browsers."
+        "title": "E-Commerce Optimization",
+        "desc": "Sub-second product catalog search, shopping carts, and integrated payment gateways."
       },
       {
         "title": "Security Auditing Gates",
-        "desc": "Rigid security compliance utilizing encrypted token states, CORS rules, and secure cookie access keys."
+        "desc": "Rigid security compliance utilizing encrypted token states, SSL certificates, and secure cookie access keys."
       }
     ],
     "process": [
@@ -70,23 +71,24 @@ const services = [
     ],
     "techStack": {
       "frontend": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
         "React.js",
         "Next.js",
-        "Angular",
-        "Vue.js",
         "Tailwind CSS"
       ],
       "backend": [
+        "PHP",
+        "Laravel",
         "Node.js",
-        "Express.js",
-        "NestJS",
-        "Go (Golang)"
+        "Express.js"
       ],
       "database": [
+        "MySQL",
         "PostgreSQL",
         "MongoDB",
-        "Redis",
-        "MySQL"
+        "Redis"
       ],
       "cloud": [
         "AWS S3",
@@ -96,10 +98,9 @@ const services = [
       ]
     },
     "relatedProjectIds": [
-      "crm-software",
-      "erp-suite",
+      "institute-management",
       "hospital-management",
-      "school-erp"
+      "hotel-management"
     ],
     "whyChoose": {
       "team": "A team of veteran developers specializing in modern architectural design.",
@@ -119,7 +120,7 @@ const services = [
       },
       {
         "value": "99.99%",
-        "label": "Web Platform Operational Uptime"
+        "label": "Web Platform Uptime"
       },
       {
         "value": "200+",
@@ -128,51 +129,24 @@ const services = [
     ],
     "faqs": [
       {
-        "q": "Do you build custom web apps from scratch?",
-        "a": "Yes, ZYNITH specializes in custom engineering. We build clean, tailor-made applications based on your company specs rather than using generic templates."
-      },
-      {
-        "q": "What is your typical development timeline?",
-        "a": "Depending on scale, standard corporate websites take 4–6 weeks, whereas complex enterprise SaaS or custom ERP applications require 3–6 months of development."
+        "q": "Do you build custom websites from scratch?",
+        "a": "Yes, PROFUTURE specializes in custom web engineering. We build clean, tailor-made applications based on your company specs rather than using generic templates."
       },
       {
         "q": "Are your websites optimized for mobile viewports?",
         "a": "Absolutely. Every single web system is engineered with responsive grid structures, ensuring a beautiful, premium visual experience on all mobile, tablet, and desktop displays."
-      },
-      {
-        "q": "How do you secure web platforms?",
-        "a": "We apply industry-standard security models: strict SSL/TLS data encryptions, JWT/session gates, database sanitize parameters preventing SQL injections, and routine safety audits."
-      },
-      {
-        "q": "Do you provide post-launch maintenance?",
-        "a": "Yes. ZYNITH provides dedicated support packages including monthly security patches, dependency updates, server telemetry audits, and feature expansion modules."
       }
     ],
     "portfolio": [
       {
-        "name": "CRM Platform",
-        "desc": "A dynamic B2B lead pipeline and sales tracking dashboard built on React & Node.",
-        "image": "/images/crm_dashboard.png"
+        "name": "E-Commerce Platform",
+        "desc": "A high-performance online catalog featuring secure payment checkouts.",
+        "image": "/images/inventory_warehouse.png"
       },
       {
-        "name": "ERP Solution",
-        "desc": "A secure multi-tenant corporate ERP bridging HR, inventory shelves, and ledger balance sheets.",
-        "image": "/images/inventory_engine.png"
-      },
-      {
-        "name": "E-Commerce Store",
-        "desc": "A high-performance, fast online catalog featuring secure payment checkouts and dynamic cart systems.",
-        "image": "/images/service_web_dev.png"
-      },
-      {
-        "name": "Healthcare Portal",
-        "desc": "A HIPAA-compliant medical portal coordinating clinician appointments, diagnostic rosters, and patient charts.",
-        "image": "/images/hospital_system.png"
-      },
-      {
-        "name": "School ERP",
-        "desc": "A comprehensive educational manager coordinating enrollment, biometric shift logs, and digital grading.",
-        "image": "/images/lms_dashboard.png"
+        "name": "Hospital Website",
+        "desc": "A fully responsive healthcare information and registration website.",
+        "image": "/images/hospital_clinic.png"
       }
     ]
   },
@@ -180,21 +154,23 @@ const services = [
     "id": "mobile-app-development",
     "name": "Mobile App Development",
     "heroTitle": "Mobile App Development Services",
-    "description": "Create powerful Android and iOS applications with exceptional user experiences.",
+    "description": "High-performance mobile applications for Android, iOS, and Hybrid platforms, including Food, School ERP, and Healthcare Apps.",
     "heroImage": "/images/service_mobile_dev.png",
     "about": {
-      "what": "Custom Mobile App Development involves building beautiful native and cross-platform mobile apps for Android and iOS devices. ZYNITH designs highly responsive, asset-rich applications customized for enterprise, retail, or healthcare markets.",
-      "why": "A premium mobile app keeps your brand in your customers' pockets, drives active brand retention via push notifications, and coordinates on-demand geolocation features in real-time.",
-      "how": "ZYNITH constructs fast Flutter and React Native architectures. We integrate biometrics validation, payment processors, background sync databases, and visual interactive screens that pass App Store guidelines on first submit."
+      "what": "Custom Mobile App Development involves building beautiful, high-performance native and cross-platform apps for Android and iOS devices. PROFUTURE designs highly responsive, asset-rich applications customized for enterprise, retail, or healthcare markets.",
+      "why": "A premium mobile app keeps your brand in your customers' pockets, drives active brand retention via push notifications, and coordinates on-demand features in real-time.",
+      "how": "PROFUTURE constructs fast Flutter and React Native architectures. We integrate biometrics validation, payment processors, background sync databases, and visual interactive screens that pass App Store guidelines."
     },
     "services": [
-      "Android Apps",
-      "iOS Apps",
-      "Hybrid Apps",
-      "Flutter Apps",
-      "React Native Apps",
-      "Enterprise Apps",
-      "On-Demand Apps"
+      "Android App Development",
+      "iOS App Development",
+      "Hybrid App Development",
+      "E-Commerce Apps",
+      "Food Delivery Apps",
+      "Grocery Delivery Apps",
+      "School ERP Apps",
+      "Healthcare Apps",
+      "Taxi Booking Apps"
     ],
     "features": [
       {
@@ -248,9 +224,8 @@ const services = [
       "frontend": [
         "Flutter",
         "React Native",
-        "Swift",
         "Kotlin",
-        "Dart"
+        "Swift"
       ],
       "backend": [
         "Node.js",
@@ -260,7 +235,6 @@ const services = [
       "database": [
         "Firestore",
         "SQLite",
-        "PostgreSQL",
         "Realm"
       ],
       "cloud": [
@@ -272,7 +246,8 @@ const services = [
     },
     "relatedProjectIds": [
       "hospital-management",
-      "hotel-management"
+      "hotel-management",
+      "institute-management"
     ],
     "whyChoose": {
       "team": "Mobile engineering veterans with multiple successful App Store launches.",
@@ -284,11 +259,11 @@ const services = [
     "metrics": [
       {
         "value": "4.9/5",
-        "label": "Average Play Store App Rating"
+        "label": "Average App Rating"
       },
       {
         "value": "99.9%",
-        "label": "Crash-Free Operational Sessions Rate"
+        "label": "Crash-Free Sessions"
       },
       {
         "value": "65%",
@@ -296,241 +271,455 @@ const services = [
       },
       {
         "value": "10M+",
-        "label": "Downloads Managed Across Stores"
+        "label": "Downloads Managed"
       }
     ],
     "faqs": [
       {
         "q": "Do you develop native apps or cross-platform apps?",
-        "a": "We build both. We highly recommend Flutter or React Native for cross-platform efficiency (which saves up to 40% in cost), but we construct native Swift/Kotlin apps when specialized hardware control is required."
+        "a": "We build both. We highly recommend Flutter or React Native for cross-platform efficiency, but we construct native Swift/Kotlin apps when specialized hardware control is required."
       },
       {
-        "q": "How long does it take to publish an app?",
-        "a": "Standard mobile applications take 2 to 4 months of agile design and coding, which includes the rigid App Store review and publishing steps."
-      },
-      {
-        "q": "Will ZYNITH handle App Store submissions?",
-        "a": "Yes. ZYNITH coordinates the entire deployment lifecycle, including preparing developer profiles, compiling release certificates, drafting guidelines compliance checklists, and pushing stores live."
-      },
-      {
-        "q": "Can my app function without an active internet connection?",
-        "a": "Yes. We design offline-capable databases (using Realm or SQLite) that store user actions locally and synchronize with central cloud layers once connection returns."
-      },
-      {
-        "q": "How do you manage mobile app updates?",
-        "a": "We configure OTA (Over-The-Air) update engines when using hybrid frameworks for instant JS updates, and coordinate standard app store update releases for native builds."
+        "q": "Will PROFUTURE handle App Store submissions?",
+        "a": "Yes. PROFUTURE coordinates the entire deployment lifecycle, including preparing developer profiles, compiling release certificates, drafting guidelines compliance checklists, and pushing stores live."
       }
     ],
     "portfolio": [
       {
         "name": "Food Delivery App",
-        "desc": "A lightning-fast native delivery app featuring real-time GPS tracing and one-click digital checkouts.",
-        "image": "/images/service_mobile_dev.png"
-      },
-      {
-        "name": "Healthcare App",
-        "desc": "A secure clinical mobile app displaying doctor schedules, appointment locks, and patient health profiles.",
-        "image": "/images/hospital_clinic.png"
+        "desc": "A native delivery app featuring real-time GPS tracing and one-click digital checkouts.",
+        "image": "/images/inventory_engine.png"
       },
       {
         "name": "Learning App",
-        "desc": "A fully responsive mobile LMS app with class timelines, push alert registers, and exam scores.",
-        "image": "/images/education_admissions.png"
-      },
-      {
-        "name": "Booking App",
-        "desc": "An elegant luxury resort property app booking stays, POS dining folios, and scheduling housekeeping.",
-        "image": "/images/hotel_booking.png"
-      },
-      {
-        "name": "Fintech App",
-        "desc": "A secure mobile accounting hub tracking transaction history, direct ledger transfers, and encrypted bank syncing.",
-        "image": "/images/payroll_payslip.png"
+        "desc": "A fully responsive mobile LMS app with class timelines and exam scores.",
+        "image": "/images/lms_dashboard.png"
       }
     ]
   },
   {
-    "id": "ui-ux-design",
-    "name": "UI/UX Design",
-    "heroTitle": "UI/UX Design Services",
-    "description": "Design intuitive and visually engaging digital experiences that delight users.",
-    "heroImage": "/images/service_ui_ux.png",
+    "id": "erp-crm-solutions",
+    "name": "ERP & CRM Solutions",
+    "heroTitle": "Custom ERP & CRM Software Development",
+    "description": "Custom enterprise solutions designed to streamline business operations, including School ERP, College ERP, and Hospital ERP.",
+    "heroImage": "/images/service_erp_crm.png",
     "about": {
-      "what": "Custom UI/UX Design is the art and science of mapping elegant user journeys, visual themes, wireframes, and design systems. ZYNITH designs premium, modern SaaS interfaces that delight customers and enhance usability.",
-      "why": "A beautiful design forms your brand's first impression, simplifies user workflows, decreases checkout friction, and drastically reduces backend development revisions.",
-      "how": "ZYNITH designs mockups using Figma. We build rich components, structured design systems, dynamic user charts, responsive viewports layouts, and clickable interactive prototypes for client validation."
+      "what": "Custom ERP & CRM Solutions involve building centralized, multi-tenant databases designed specifically around your corporate workflows. We map and engineer automation tools that replace spreadsheets and legacy software.",
+      "why": "Modern enterprises require real-time visibility into inventory, automated HRMS check-ins, double-entry financial ledger accuracy, and streamlined customer communication channels.",
+      "how": "PROFUTURE constructs secure ERP/CRM engines using Node.js, Laravel, PostgreSQL, and AWS clusters. We secure database layers, implement role-based access keys, and build custom visual control dashboards."
     },
     "services": [
-      "Product Design",
-      "Wireframing",
-      "Prototyping",
-      "UX Research",
-      "Design Systems",
-      "Dashboard Design",
-      "Mobile UI Design"
+      "School ERP",
+      "College ERP",
+      "Hospital ERP",
+      "HRMS & Payroll System",
+      "Inventory Management System",
+      "CRM Software",
+      "Manufacturing ERP",
+      "Transport Management System",
+      "Pharmacy Management System"
     ],
     "features": [
       {
-        "title": "Dynamic User Flows",
-        "desc": "Detailed journey wireframes documenting user clicks and paths before code compilation."
+        "title": "Centralized Directories",
+        "desc": "Unified databases archiving corporate records, asset rosters, and client communication timelines."
       },
       {
-        "title": "Harmonized Design Systems",
-        "desc": "A robust component kit archiving standard colors, fonts, buttons, and layout styles."
+        "title": "Automated Workflows",
+        "desc": "Custom billing triggers, payroll processing pipelines, and auto-scheduling algorithms."
       },
       {
-        "title": "Clickable Prototypes",
-        "desc": "Figma-based interactive prototypes giving stakeholders a real simulation of the web page."
+        "title": "Real-time Telemetry",
+        "desc": "Interactive charts charting stock inventory levels, revenue ledgers, and logistics maps."
       },
       {
-        "title": "Usability Heatmaps research",
-        "desc": "UX audits identifying click hotspots, layout bottlenecks, and conversion optimizations."
+        "title": "Granular Access Control",
+        "desc": "Role-based token states shielding sensitive financial data from unauthorized queries."
       }
     ],
     "process": [
-      {
-        "title": "Discovery",
-        "desc": "Auditing product requirements, researching competitors, and mapping ideal user profiles."
-      },
-      {
-        "title": "Planning",
-        "desc": "Drafting basic structural wireframes and key navigational flows."
-      },
-      {
-        "title": "Design",
-        "desc": "Designing visual layouts, HSL color palettes, and standard text variables."
-      },
-      {
-        "title": "Development",
-        "desc": "Constructing high-fidelity UI components, customized vector icons, and detailed dashboards."
-      },
-      {
-        "title": "Testing",
-        "desc": "Collecting feedback via interactive prototype reviews and performing A/B usability audits."
-      },
-      {
-        "title": "Deployment",
-        "desc": "Handing off pixel-perfect Figma source files with complete CSS code specs to developers."
-      },
-      {
-        "title": "Support",
-        "desc": "Iterating layout components during coding sprints and auditing final frontend render parity."
-      }
+      { "title": "Discovery", "desc": "Auditing operational business goals and current spreadsheets." },
+      { "title": "Planning", "desc": "Structuring schema wireframes and modular database layers." },
+      { "title": "Design", "desc": "Designing user-friendly command dashboards and report views in Figma." },
+      { "title": "Development", "desc": "Incremental coding of CRM/ERP modules and APIs." },
+      { "title": "Testing", "desc": "Rigid database query speed auditing and data sync testing." },
+      { "title": "Deployment", "desc": "Zero-downtime ledger migration to production servers." },
+      { "title": "Support", "desc": "24/7 telemetry monitoring and custom report updates." }
     ],
     "techStack": {
-      "frontend": [
-        "Figma",
-        "Adobe XD",
-        "Sketch",
-        "InVision"
-      ],
-      "backend": [
-        "Illustrator",
-        "Photoshop",
-        "After Effects"
-      ],
-      "database": [
-        "Design Tokens JSON",
-        "Storybook CSS Sync"
-      ],
-      "cloud": [
-        "Figma Cloud",
-        "Zeplin",
-        "Jira Integration"
-      ]
+      "frontend": ["React.js", "Angular", "Vue.js", "Tailwind CSS"],
+      "backend": ["Node.js", "Express.js", "PHP", "Laravel"],
+      "database": ["PostgreSQL", "MySQL", "MongoDB", "Redis"],
+      "cloud": ["AWS S3", "EC2", "Docker", "Kubernetes"]
+    },
+    "relatedProjectIds": [
+      "institute-management",
+      "hospital-management",
+      "inventory-accounting",
+      "payroll-management"
+    ],
+    "whyChoose": {
+      "team": "Enterprise system architects with deep experience in supply chain and database workflows.",
+      "agile": "Active staging environments displaying live ledger configurations.",
+      "delivery": "Structured milestones assuring complete transition of historical data.",
+      "support": "Continuous post-launch developer support and database tuning.",
+      "scale": "Auto-scaling server matrices built to host millions of active invoices."
+    },
+    "metrics": [
+      { "value": "80%", "label": "Reduction in Admin Workload" },
+      { "value": "99.9%", "label": "Data Synchronization Accuracy" },
+      { "value": "65%", "label": "Increase in Sales Lead Conversion" },
+      { "value": "500+", "label": "Custom Reports Automated" }
+    ],
+    "faqs": [
+      { "q": "Can you migrate our data from offline Excel sheets?", "a": "Yes. PROFUTURE specializes in data sanitization and migration. We parse, clean, and map your spreadsheet data directly into database structures." },
+      { "q": "Do you support role-based user permissions?", "a": "Absolutely. Every ERP/CRM module is built with granular permission controls, restricting access based on user credentials." }
+    ],
+    "portfolio": [
+      { "name": "B2B CRM Portal", "desc": "Custom client and pipeline tracking manager.", "image": "/images/crm_dashboard.png" },
+      { "name": "Manufacturing ERP", "desc": "Central inventory and procurement tracker.", "image": "/images/inventory_warehouse.png" }
+    ]
+  },
+  {
+    "id": "saas-products",
+    "name": "SaaS Products",
+    "heroTitle": "Multi-Tenant SaaS Product Engineering",
+    "description": "Cloud-based software solutions that improve productivity and operational efficiency, including Multi-School ERP and LMS Platforms.",
+    "heroImage": "/images/service_cloud.png",
+    "about": {
+      "what": "Custom SaaS Product Engineering involves building highly scalable, multi-tenant cloud software with tenant isolation configurations, integrated billing modules, and user registration pipelines.",
+      "why": "Deploying a cloud SaaS framework enables global accessibility, recurring subscription revenue, centralized feature deployments, and minimized overhead costs.",
+      "how": "PROFUTURE structures SaaS applications on Next.js, Node.js, and serverless edge databases, configuring secure stripe payments and containerized auto-scaling deployment channels."
+    },
+    "services": [
+      "Multi-School ERP SaaS",
+      "LMS SaaS Platform",
+      "HRMS SaaS",
+      "CRM SaaS",
+      "Attendance Management SaaS",
+      "Billing & Invoicing Software",
+      "Project Management Software"
+    ],
+    "features": [
+      {
+        "title": "Tenant State Isolation",
+        "desc": "Logical database separation keeping each subscriber client's data isolated and secure."
+      },
+      {
+        "title": "Subscription Gateways",
+        "desc": "Integrated Stripe/PayPal payments managing active tiers, upgrades, and cancellations."
+      },
+      {
+        "title": "Scalable Infrastructure",
+        "desc": "AWS microservices that dynamically expand CPU nodes based on tenant workloads."
+      },
+      {
+        "title": "API-First Architecture",
+        "desc": "Comprehensive REST/GraphQL endpoints enabling subscribers to build custom widgets."
+      }
+    ],
+    "process": [
+      { "title": "Discovery", "desc": "Auditing SaaS workflows, features list, and tier schemes." },
+      { "title": "Planning", "desc": "Designing multi-tenancy schemas and subscription database gates." },
+      { "title": "Design", "desc": "Creating responsive user onboarding interfaces and dashboards." },
+      { "title": "Development", "desc": "Writing Next.js templates, backend microservices, and stripe APIs." },
+      { "title": "Testing", "desc": "Simulating high volume tenant queries and security penetration diagnostics." },
+      { "title": "Deployment", "desc": "Launching containerized microservices to production clouds." },
+      { "title": "Support", "desc": "24/7 server monitoring, performance audits, and patch rollouts." }
+    ],
+    "techStack": {
+      "frontend": ["Next.js", "TypeScript", "Tailwind CSS", "React.js"],
+      "backend": ["Node.js", "Express.js", "NestJS", "Go (Golang)"],
+      "database": ["PostgreSQL", "Redis", "MongoDB"],
+      "cloud": ["AWS ECS", "Vercel", "Docker", "Kubernetes"]
+    },
+    "relatedProjectIds": [
+      "school-erp",
+      "hrms-software",
+      "payroll-management",
+      "crm-software"
+    ],
+    "whyChoose": {
+      "team": "Certified SaaS developers specializing in multi-tenant structures.",
+      "agile": "Fast iteration cycles letting you launch a secure MVP in 4-6 weeks.",
+      "delivery": "Clean codebases backed by direct developer handoff specs.",
+      "support": "Constant infrastructure checking to ensure zero tenant downtime.",
+      "scale": "Auto-scaling server matrices built to support millions of page hits."
+    },
+    "metrics": [
+      { "value": "99.99%", "label": "SaaS Platform Uptime" },
+      { "value": "85%", "label": "Decrease in Onboarding Friction" },
+      { "value": "60%", "label": "Infrastructure Cost Optimization" },
+      { "value": "10M+", "label": "Daily API Transactions Routed" }
+    ],
+    "faqs": [
+      { "q": "How do you secure tenant databases?", "a": "We apply strict database tenant identifiers in all schema queries or isolate databases using schema-per-tenant configurations to prevent cross-tenant data leaks." },
+      { "q": "Do you assist with Stripe or payment gateway setup?", "a": "Yes. We coordinate the full setup of billing accounts, webhooks, and payment links, allowing automated tier transitions." }
+    ],
+    "portfolio": [
+      { "name": "LMS SaaS Platform", "desc": "Multi-tenant learning system with video hosting.", "image": "/images/lms_dashboard.png" },
+      { "name": "HRMS SaaS Hub", "desc": "Central corporate workforce directory for subscribers.", "image": "/images/payroll_hub.png" }
+    ]
+  },
+  {
+    "id": "ai-machine-learning-solutions",
+    "name": "AI & Machine Learning Solutions",
+    "heroTitle": "Artificial Intelligence & Machine Learning",
+    "description": "Intelligent systems that help businesses automate processes, improve decision-making, and unlock insights.",
+    "heroImage": "/images/service_ai.png",
+    "about": {
+      "what": "Custom AI & Machine Learning Solutions involve building GPT-4 based generative frameworks, fine-tuned LLM agents, predictive datasets algorithms, OCR invoice extraction engines, and autonomous support chat handlers.",
+      "why": "Deploying automated generative AI pipelines reduces customer support costs, automates high-volume document reads, models future inventory levels, and uncovers hidden commercial anomalies.",
+      "how": "PROFUTURE writes custom AI solutions in Python/FastAPI. We fine-tune LLM networks, connect Qdrant vector databases, construct LangChain retrieval systems, and integrate conversational WhatsApp pipelines."
+    },
+    "services": [
+      "AI Chatbot Development",
+      "AI Voice Assistant",
+      "Predictive Analytics",
+      "Recommendation Systems",
+      "Face Recognition Systems",
+      "OCR Document Processing",
+      "AI-Powered Learning Platforms",
+      "Generative AI Solutions"
+    ],
+    "features": [
+      {
+        "title": "Generative AI Agents",
+        "desc": "Fine-tuned autonomous LLM agents trained on corporate files to resolve complex tickets."
+      },
+      {
+        "title": "Vector Storage Retrieval",
+        "desc": "Ultra-fast Qdrant database clusters providing semantic search parameters across documents."
+      },
+      {
+        "title": "Document Intelligence OCR",
+        "desc": "Automated OCR scanners classifying invoices, extracting fields, and logging records in ledgers."
+      },
+      {
+        "title": "Predictive ML Dashboards",
+        "desc": "High-performance analytics engines charting demand forecasts and fraud alert monitors."
+      }
+    ],
+    "process": [
+      { "title": "Discovery", "desc": "Identifying workflow automation targets, data availability, and AI models options." },
+      { "title": "Planning", "desc": "Structuring data retrieval logic, LangChain layers, and dynamic prompt templates." },
+      { "title": "Design", "desc": "Designing responsive chatbot chat boxes and interactive analytics screens." },
+      { "title": "Development", "desc": "Fine-tuning models, connecting vector databases, and constructing FastAPI pipelines." },
+      { "title": "Testing", "desc": "Auditing model hallucination rates, data extraction accuracies, and safety gates." },
+      { "title": "Deployment", "desc": "Deploying containerized AI microservices to secure AWS/Azure systems." },
+      { "title": "Support", "desc": "Continuous model updates, dataset expansions, and checking conversation accuracy logs." }
+    ],
+    "techStack": {
+      "frontend": ["Python", "FastAPI", "LangChain", "OpenAI API"],
+      "backend": ["PyTorch", "HuggingFace", "TensorFlow", "Scikit-Learn"],
+      "database": ["Qdrant Vector DB", "PostgreSQL", "Redis", "Elasticsearch"],
+      "cloud": ["AWS ECS", "SageMaker", "Docker", "LangSmith Analytics"]
+    },
+    "relatedProjectIds": [
+      "ai-chatbot",
+      "ai-support-agent",
+      "ai-resume-screening",
+      "ai-document-intelligence"
+    ],
+    "whyChoose": {
+      "team": "Generative AI and LangChain developers specializing in model training and deployment.",
+      "agile": "Regular sprint compiles, prompt experiments, and active UI previews.",
+      "delivery": "On-time delivery of safe models backed by compliance audits.",
+      "support": "Continuous checking of model drift, prompt safety, and accuracy.",
+      "scale": "Scalable vector and API clusters configured to handle thousands of concurrent queries."
+    },
+    "metrics": [
+      { "value": "85%", "label": "Automated Ticket Resolutions" },
+      { "value": "10X", "label": "Increase in Processing Speed" },
+      { "value": "98.5%", "label": "Model Accuracy Rate" },
+      { "value": "50%", "label": "Workforce Cost Reduction" }
+    ],
+    "faqs": [
+      { "q": "How secure is my company data when training AI?", "a": "Highly secure. PROFUTURE deploys private vector databases and isolated LLM API nodes, ensuring your corporate training data is never shared." },
+      { "q": "What is RAG (Retrieval-Augmented Generation)?", "a": "RAG architectures optimize prompt flows by fetching relevant documents from private vector stores and passing them to LLMs for accurate, halluncination-free responses." }
+    ],
+    "portfolio": [
+      { "name": "AI Support Bot", "desc": "RAG chat bot answering user queries.", "image": "/images/ai_support.png" },
+      { "name": "Invoice Parser", "desc": "AI scanner extracting fields from invoice PDFs.", "image": "/images/inventory_warehouse.png" }
+    ]
+  },
+  {
+    "id": "digital-marketing-services",
+    "name": "Digital Marketing Services",
+    "heroTitle": "Data-Driven Digital Marketing Services",
+    "description": "Grow your online presence and generate quality leads through Search Engine Optimization (SEO), Ads Management, and Content Campaigns.",
+    "heroImage": "/images/service_marketing.png",
+    "about": {
+      "what": "Digital Marketing involves the strategic design of search campaigns (SEO), paid advertising funnels, conversion optimization landing pages, and email sequences that capture audience attention.",
+      "why": "A modern brand requires organic traffic and cost-optimized ad spends to continuously acquire prospects, capture search keywords, and increase lifetime user values.",
+      "how": "PROFUTURE optimizes metadata keywords, deploys conversion-oriented landing pages, configures Google/Meta analytics trackers, and creates data-backed automated email campaigns."
+    },
+    "services": [
+      "Search Engine Optimization (SEO)",
+      "Google Ads",
+      "Facebook Ads",
+      "Instagram Marketing",
+      "YouTube Marketing",
+      "Content Marketing",
+      "Email Marketing",
+      "Lead Generation Campaigns"
+    ],
+    "features": [
+      {
+        "title": "Search Engine Optimization",
+        "desc": "Keyword indexing upgrades, metadata tuning, and content architectures to rank on search engines."
+      },
+      {
+        "title": "Ads Conversion Audits",
+        "desc": "Maximizing CPC returns by isolating high-converting demographic criteria."
+      },
+      {
+        "title": "Email Sequences",
+        "desc": "Automated email workflows sending drip templates to qualify potential client lists."
+      },
+      {
+        "title": "Visitor Telemetry Setup",
+        "desc": "Google Analytics dashboards tracking bounce rates, click sources, and checkout paths."
+      }
+    ],
+    "process": [
+      { "title": "Discovery", "desc": "Auditing organic keywords, competitor rankings, and audience locations." },
+      { "title": "Planning", "desc": "Drafting search calendars and CPC marketing allocation spreadsheets." },
+      { "title": "Design", "desc": "Designing high-converting banner ads, landing pages, and lead registers." },
+      { "title": "Development", "desc": "Applying metadata edits and setting up live Google/Meta campaigns." },
+      { "title": "Testing", "desc": "A/B testing text headlines and landing page layouts." },
+      { "title": "Deployment", "desc": "Launching PPC pipelines and automated tracking scripts." },
+      { "title": "Support", "desc": "Weekly report check-ups, keyword adjustments, and budget optimizations." }
+    ],
+    "techStack": {
+      "frontend": ["Google Analytics", "Google Tag Manager", "Hotjar", "HubSpot"],
+      "backend": ["SEMrush", "Ahrefs", "Google Keyword Planner"],
+      "database": ["Mailchimp", "SendGrid", "ActiveCampaign"],
+      "cloud": ["Meta Ads Manager", "Google Ads Editor", "LinkedIn Campaign Manager"]
+    },
+    "relatedProjectIds": [
+      "crm-software"
+    ],
+    "whyChoose": {
+      "team": "Certified search experts and copywriters specializing in enterprise B2B sales growth.",
+      "agile": "Bi-weekly transparent campaign updates and real-time performance reports.",
+      "delivery": "Rigid lead and traffic metrics target projections backed by expert execution.",
+      "support": "Constant checking of ad expenditures and ad creative fresh-ups.",
+      "scale": "Scalable sales funnels built to absorb high visitor traffic spikes."
+    },
+    "metrics": [
+      { "value": "150%", "label": "Organic Traffic Growth" },
+      { "value": "4X", "label": "Increase in Leads" },
+      { "value": "35%", "label": "Acquisition Cost Reduction" },
+      { "value": "98%", "label": "Client Retention Rating" }
+    ],
+    "faqs": [
+      { "q": "How long does SEO take to show results?", "a": "Organic SEO is a compounding long-term strategy. Basic indexing updates show within weeks, but competitive keyword gains require 3 to 6 months of active content publishing." },
+      { "q": "Do you design marketing landing pages?", "a": "Yes. Our UI/UX and development teams design high-converting, mobile-responsive landing pages synchronized with your tracking tags." }
+    ],
+    "portfolio": [
+      { "name": "B2B Lead Campaign", "desc": "PPC lead campaign generating verified corporate contacts.", "image": "/images/crm_dashboard.png" },
+      { "name": "Health Search SEO", "desc": "Organic keyword optimization climbing local healthcare directories.", "image": "/images/hospital_clinic.png" }
+    ]
+  },
+  {
+    "id": "graphic-creative-services",
+    "name": "Graphic & Creative Services",
+    "heroTitle": "Creative Branding & Graphic Design Services",
+    "description": "Establish a premium brand identity through professional Logo Design, Social Media Creatives, brochures, and UI/UX Design.",
+    "heroImage": "/images/service_ui_ux.png",
+    "about": {
+      "what": "Custom Graphic and Creative Services involve crafting harmonized design systems, professional brochures, custom SVG icons, social media assets, and vector layouts that establish brand authority.",
+      "why": "A premium visual identity commands consumer trust, differentiates your products from market alternatives, and provides an aesthetic guideline for all media platforms.",
+      "how": "PROFUTURE designs custom branding assets in Figma, Photoshop, and Illustrator, structuring layouts with clean typography, tailored HSL color palettes, and modern graphic trends."
+    },
+    "services": [
+      "Logo Design",
+      "Brochure Design",
+      "Social Media Creatives",
+      "UI/UX Design",
+      "Banner Design",
+      "Motion Graphics",
+      "Video Editing"
+    ],
+    "features": [
+      {
+        "title": "Brand Design Kits",
+        "desc": "Comprehensive brand assets archiving logo vectors, color spaces, and font combinations."
+      },
+      {
+        "title": "Interactive Figma Files",
+        "desc": "Pixel-perfect mobile and web screen layouts complete with CSS measurements for developers."
+      },
+      {
+        "title": "Bespoke Vector Art",
+        "desc": "Custom SVG icons and shapes ensuring original and sharp display renderings."
+      },
+      {
+        "title": "Motion & Animation",
+        "desc": "Engaging motion graphic loops and video edits that drive social click-through conversion rates."
+      }
+    ],
+    "process": [
+      { "title": "Discovery", "desc": "Auditing competitor visual aesthetics and company brand goals." },
+      { "title": "Planning", "desc": "Drafting moodboards, structural wireframes, and concept outlines." },
+      { "title": "Design", "desc": "Creating logo concepts, vector variations, and color schemes." },
+      { "title": "Development", "desc": "Finalizing high-fidelity graphics, SVG files, and media timelines." },
+      { "title": "Testing", "desc": "Gathering user preferences and testing scale responsiveness." },
+      { "title": "Deployment", "desc": "Handing off organized vector source assets to client profiles." },
+      { "title": "Support", "desc": "Routine design refresh-ups and marketing graphic adjustments." }
+    ],
+    "techStack": {
+      "frontend": ["Figma", "Sketch", "Adobe XD", "InVision"],
+      "backend": ["Photoshop", "Illustrator", "After Effects", "Premiere Pro"],
+      "database": ["Design Tokens JSON", "Storybook CSS Sync"],
+      "cloud": ["Figma Cloud", "Zeplin", "Jira Integration"]
     },
     "relatedProjectIds": [
       "crm-software",
       "ai-chatbot"
     ],
     "whyChoose": {
-      "team": "Experienced UX researchers and artists specializing in premium enterprise SaaS visual styles.",
-      "agile": "Weekly Figma design system updates and interactive review sessions.",
+      "team": "Experienced designers and artists specializing in premium enterprise SaaS visual styles.",
+      "agile": "Weekly Figma updates and active interactive review sessions.",
       "delivery": "On-time delivery of fully organized layer files with developer handoff sheets.",
       "support": "Collaboration with frontend developers to ensure 100% design fidelity.",
       "scale": "Scalable style sheets and components configured for large application frameworks."
     },
     "metrics": [
-      {
-        "value": "95%",
-        "label": "Increase in User Usability Satisfaction"
-      },
-      {
-        "value": "45%",
-        "label": "Reduction in Frontend Coding Cycles"
-      },
-      {
-        "value": "2.5X",
-        "label": "Faster Onboarding for SaaS Users"
-      },
-      {
-        "value": "500+",
-        "label": "Figma UI Components Constructed"
-      }
+      { "value": "95%", "label": "Increase in Brand Recognition" },
+      { "value": "45%", "label": "Reduction in Developer Lag" },
+      { "value": "100%", "label": "Custom Vector Quality" },
+      { "value": "500+", "label": "Graphic Assets Handed Off" }
     ],
     "faqs": [
-      {
-        "q": "What files do you deliver upon design completion?",
-        "a": "We deliver organized Figma files including complete vector components, structured user flow wireframes, full style guides, and clickable dynamic prototypes."
-      },
-      {
-        "q": "Do you perform market competitor research?",
-        "a": "Yes. Our UX process starts with product discovery and competitive audits to ensure ZYNITH's designs differentiate your brand."
-      },
-      {
-        "q": "Can you design custom icons and illustrations?",
-        "a": "Yes. We create beautiful bespoke SVG icons and custom vector illustrations to ensure a consistent corporate theme."
-      },
-      {
-        "q": "Do you design for both dark and light modes?",
-        "a": "Yes. We can design comprehensive, synchronized UI stylesheets for both dark mode and light mode based on your target audience."
-      },
-      {
-        "q": "How do you coordinate with frontend developers?",
-        "a": "We deliver designs via Figma Dev Mode, providing developers with structural grid layouts, exact spacing indexes, font metrics, and ready-to-copy CSS rules."
-      }
+      { "q": "Do you deliver original vector files?", "a": "Yes. Every single asset is delivered in source vector formats (.AI, .EPS, .SVG, or organized Figma files) with full commercial ownership rights." },
+      { "q": "Can you upgrade our existing logo?", "a": "Absolutely. We specialize in corporate visual redesigns, updating old branding concepts with modern grids and color schemes." }
     ],
     "portfolio": [
-      {
-        "name": "SaaS Dashboard",
-        "desc": "Figma-designed enterprise command workspace wireframe detailing complex user widgets, charts, and navigation flows.",
-        "image": "/images/service_ui_ux.png"
-      },
-      {
-        "name": "Banking App",
-        "desc": "High-fidelity clickable mobile application prototypes detailing sub-second payment transfers user screens.",
-        "image": "/images/payroll_payslip.png"
-      },
-      {
-        "name": "Healthcare Portal",
-        "desc": "User flow diagrams mapping inpatient admission lines, bed slots, and diagnostic schedules.",
-        "image": "/images/hospital_clinic.png"
-      },
-      {
-        "name": "AI Platform UI",
-        "desc": "Sleek dark and light mode UI component system detailing prompt inputs and vector search indexes.",
-        "image": "/images/defi_telemetry.png"
-      }
+      { "name": "SaaS Platform UI System", "desc": "Figma-designed enterprise command workspace wireframe.", "image": "/images/defi_telemetry.png" },
+      { "name": "Brand Identity Design", "desc": "Custom logo and corporate design guidelines.", "image": "/images/crm_dashboard.png" }
     ]
   },
   {
-    "id": "cloud-solutions",
-    "name": "Cloud Solutions",
+    "id": "cloud-devops-services",
+    "name": "Cloud & DevOps Services",
     "heroTitle": "Cloud Infrastructure & DevOps Solutions",
-    "description": "Deploy, scale, and manage secure cloud infrastructure with confidence.",
-    "heroImage": "/images/fleet_router.png",
+    "description": "Deploy, scale, and manage secure cloud infrastructure with confidence using AWS, Azure, CI/CD automation, and Kubernetes.",
+    "heroImage": "/images/service_cloud.png",
     "about": {
       "what": "Custom Cloud Solutions and DevOps Automation coordinates secure, scalable cloud architecture design, server migrations, containerization, automated pipeline scripts, and live metric tracking.",
       "why": "Scaling SaaS apps need 99.99% operational uptime, auto-scaling clusters, bulletproof firewall gates, and sub-second CI/CD deployments to ensure uninterrupted business services.",
-      "how": "ZYNITH builds cloud registries on AWS and Azure. We configure containerized Docker files, orchestrate Kubernetes nodes, write Jenkins/GitHub Actions CI/CD pipelines, and monitor status 24/7."
+      "how": "PROFUTURE builds cloud registries on AWS and Azure. We configure containerized Docker files, orchestrate Kubernetes nodes, write Jenkins/GitHub Actions CI/CD pipelines, and monitor status 24/7."
     },
     "services": [
-      "Cloud Migration",
-      "DevOps Automation",
-      "CI/CD Setup",
+      "AWS Deployment",
+      "Azure Services",
+      "Google Cloud Services",
       "Server Management",
-      "Containerization",
-      "Kubernetes Deployment"
+      "CI/CD Setup",
+      "Docker & Kubernetes",
+      "Cloud Security"
     ],
     "features": [
       {
@@ -546,67 +735,28 @@ const services = [
         "desc": "Securely writing cloud environments using Terraform files for rapid, error-free cluster launches."
       },
       {
-        "title": "Live Telemetry telemetry",
+        "title": "Live Telemetry Telemetry",
         "desc": "24/7 server health dashboards displaying CPU loads, database speeds, and traffic charts."
       }
     ],
     "process": [
-      {
-        "title": "Discovery",
-        "desc": "Auditing active software pipelines, server costs, and security requirements."
-      },
-      {
-        "title": "Planning",
-        "desc": "Designing secure cloud architectures, cluster sizing charts, and CI/CD logs."
-      },
-      {
-        "title": "Design",
-        "desc": "Drafting VPC maps, database security rules, and cluster blueprints."
-      },
-      {
-        "title": "Development",
-        "desc": "Writing Terraform scripts, containerizing apps with Docker, and setting up CI/CD workflows."
-      },
-      {
-        "title": "Testing",
-        "desc": "Performing load simulations, server failover audits, and security penetrations."
-      },
-      {
-        "title": "Deployment",
-        "desc": "Zero-downtime database and server migrations to production clouds."
-      },
-      {
-        "title": "Support",
-        "desc": "24/7 system monitoring, monthly security patches, and database backup audits."
-      }
+      { "title": "Discovery", "desc": "Auditing active software pipelines, server costs, and security requirements." },
+      { "title": "Planning", "desc": "Designing secure cloud architectures, cluster sizing charts, and CI/CD logs." },
+      { "title": "Design", "desc": "Drafting VPC maps, database security rules, and cluster blueprints." },
+      { "title": "Development", "desc": "Writing Terraform scripts, containerizing apps with Docker, and setting up CI/CD workflows." },
+      { "title": "Testing", "desc": "Performing load simulations, server failover audits, and security penetrations." },
+      { "title": "Deployment", "desc": "Zero-downtime database and server migrations to production clouds." },
+      { "title": "Support", "desc": "24/7 system monitoring, monthly security patches, and database backup audits." }
     ],
     "techStack": {
-      "frontend": [
-        "AWS (Amazon Web Services)",
-        "Microsoft Azure",
-        "Google Cloud Platform"
-      ],
-      "backend": [
-        "Docker",
-        "Kubernetes",
-        "Terraform",
-        "Ansible"
-      ],
-      "database": [
-        "Amazon RDS",
-        "PostgreSQL Aurora",
-        "MongoDB Atlas",
-        "Redis Enterprise"
-      ],
-      "cloud": [
-        "GitHub Actions",
-        "Jenkins",
-        "Prometheus & Grafana",
-        "Cloudflare"
-      ]
+      "frontend": ["AWS", "Microsoft Azure", "Google Cloud Platform"],
+      "backend": ["Docker", "Kubernetes", "Terraform", "Ansible"],
+      "database": ["Amazon RDS", "PostgreSQL Aurora", "MongoDB Atlas", "Redis Enterprise"],
+      "cloud": ["GitHub Actions", "Jenkins", "Prometheus & Grafana", "Cloudflare"]
     },
     "relatedProjectIds": [
-      "erp-suite"
+      "erp-suite",
+      "payroll-management"
     ],
     "whyChoose": {
       "team": "Certified AWS and DevOps architects specializing in highly secure container systems.",
@@ -616,399 +766,179 @@ const services = [
       "scale": "Auto-scaling server matrices engineered to handle millions of page hits."
     },
     "metrics": [
-      {
-        "value": "99.99%",
-        "label": "Guaranteed Production Infrastructure Uptime"
-      },
-      {
-        "value": "85%",
-        "label": "Reduction in Deployment Lag Times"
-      },
-      {
-        "value": "60%",
-        "label": "Average Infrastructure Cost Savings"
-      },
-      {
-        "value": "10M+",
-        "label": "Daily API Calls Routed Securely"
-      }
+      { "value": "99.99%", "label": "Guaranteed Uptime" },
+      { "value": "85%", "label": "Deployment Speed Increase" },
+      { "value": "60%", "label": "Average Cost Savings" },
+      { "value": "10M+", "label": "Daily API Calls Routed" }
     ],
     "faqs": [
-      {
-        "q": "What cloud platforms do you support?",
-        "a": "We are certified in AWS, Microsoft Azure, and Google Cloud, though we highly recommend AWS for massive enterprise SaaS architectures due to its robust tooling."
-      },
-      {
-        "q": "How do you prevent data loss during database migrations?",
-        "a": "We apply multi-stage migration paths: setting up live replication, performing offline tests, validating database counts, and scheduling zero-downtime shifts during low-traffic windows."
-      },
-      {
-        "q": "What is CI/CD, and why does my company need it?",
-        "a": "Continuous Integration and Continuous Deployment automates code testing and server publishing. It removes manual release errors and gets updates live in under 5 minutes."
-      },
-      {
-        "q": "Are your cloud infrastructures secure?",
-        "a": "Yes. Every cluster is built with isolated private VPCs, strict security groups, web application firewalls (WAF), encrypted storage volumes, and MFA access keys."
-      },
-      {
-        "q": "Do you assist in auditing server costs?",
-        "a": "Absolutely. We configure auto-stopping dev instances, rightsized node brackets, and AWS savings plans to reduce monthly cloud invoices by up to 60%."
-      }
+      { "q": "What cloud platforms do you support?", "a": "We are certified in AWS, Microsoft Azure, and Google Cloud, though we highly recommend AWS for massive enterprise SaaS architectures due to its robust tooling." },
+      { "q": "How do you prevent data loss during database migrations?", "a": "We apply multi-stage migration paths: setting up live replication, performing offline tests, validating database counts, and scheduling zero-downtime shifts during low-traffic windows." }
     ],
     "portfolio": [
-      {
-        "name": "Multi-Tenant SaaS",
-        "desc": "AWS Kubernetes cluster orchestration auto-scaling microservices containers under high concurrent traffic.",
-        "image": "/images/fleet_router.png"
-      },
-      {
-        "name": "ERP Infrastructure",
-        "desc": "Terraform-built multi-AZ server directories securing company financials and database ledgers.",
-        "image": "/images/defi_telemetry.png"
-      },
-      {
-        "name": "E-Commerce Cloud Setup",
-        "desc": "High throughput server matrices with containerized databases and automated CI/CD GitHub Actions pipelines.",
-        "image": "/images/inventory_warehouse.png"
-      }
+      { "name": "K8s Multi-Tenant Cluster", "desc": "AWS Kubernetes cluster orchestration auto-scaling microservices containers.", "image": "/images/crm_dashboard.png" },
+      { "name": "Company Cloud Directory", "desc": "Terraform-built multi-AZ server directory securing database ledger databases.", "image": "/images/inventory_engine.png" }
     ]
   },
   {
-    "id": "digital-marketing",
-    "name": "Digital Marketing",
-    "heroTitle": "Digital Marketing Services",
-    "description": "Grow your online presence and generate quality leads through data-driven marketing strategies.",
-    "heroImage": "/images/crm_dashboard.png",
+    "id": "cyber-security-services",
+    "name": "Cyber Security Services",
+    "heroTitle": "Enterprise Cyber Security Services & Audits",
+    "description": "Comprehensive security solutions to protect applications, networks, and data, including Website Security Audits and Penetration Testing (VAPT).",
+    "heroImage": "/images/service_security.png",
     "about": {
-      "what": "Digital Marketing is the strategic science of building online brand authority, targeting ideal customer profiles, managing paid search ads, and creating targeted sales funnels.",
-      "why": "Organic search leads, ROI-focused PPC ads, and automated email campaigns are essential to generate customer flows and sustain compound business expansion.",
-      "how": "ZYNITH creates high-converting marketing campaigns. We optimize pages for search engine indexing (SEO), configure target audience demographics, manage PPC ad spends, and design high-converting landing pages."
+      "what": "Custom Cyber Security Services involve performing rigid application audits, vulnerability scans, penetration testing, database safety checks, and secure firewall gateway configurations.",
+      "why": "A modern platform must secure user credential states, shield transactional API routers, and sanitize database columns to prevent commercial theft, leaks, or hacking attempts.",
+      "how": "PROFUTURE structures secure authentication checks, runs penetration diagnostics using OWASP protocols, configures Cloudflare Web Application Firewalls (WAF), and conducts continuous compliance reviews."
     },
     "services": [
-      "SEO",
-      "PPC Advertising",
-      "Social Media Marketing",
-      "Content Marketing",
-      "Email Marketing",
-      "Brand Building"
+      "Website Security Audit",
+      "Vulnerability Assessment",
+      "Penetration Testing (VAPT)",
+      "Network Security",
+      "Data Protection Solutions"
     ],
     "features": [
       {
-        "title": "Organic Search Optimization",
-        "desc": "Climbing Google search ranks through targeted keyword directories, content structuring, and local indexing."
+        "title": "Penetration Testing (VAPT)",
+        "desc": "Simulating system hacks to isolate database leaks or directory access loopholes."
       },
       {
-        "title": "PPC Conversion Audits",
-        "desc": "Maximizing ROI budgets on Google Ads and social channels using targeted conversion filters."
+        "title": "Secure API Gateway",
+        "desc": "Applying JWT authorization tokens, rigid CORS criteria, and rate limiter guards."
       },
       {
-        "title": "Email Drip Campaigns",
-        "desc": "Automated workflows triggering personalized follow-up campaigns to prospective customer lists."
+        "title": "Data Encryption",
+        "desc": "Encrypting customer fields, user credentials, and database cells with AES-256 standard."
       },
       {
-        "title": "Analytics Tracking Setup",
-        "desc": "Detailed tracking dashboards mapping site visitor behavior, lead sources, and acquisition costs."
+        "title": "WAF & DDoS Mitigation",
+        "desc": "Deploying Cloudflare layers to filter malicious crawler traffic and throttle request spikes."
       }
     ],
     "process": [
-      {
-        "title": "Discovery",
-        "desc": "Auditing brand presence, researching keywords, and identifying target audiences."
-      },
-      {
-        "title": "Planning",
-        "desc": "Designing comprehensive search campaigns, content calendars, and PPC budget guides."
-      },
-      {
-        "title": "Design",
-        "desc": "Creating beautiful marketing ad creatives, landing pages, and lead forms."
-      },
-      {
-        "title": "Development",
-        "desc": "Launching search engine optimization modifications and setting up active PPC ad campaigns."
-      },
-      {
-        "title": "Testing",
-        "desc": "A/B testing ad headlines, comparing landing page layouts, and checking lead paths."
-      },
-      {
-        "title": "Deployment",
-        "desc": "Pushing optimized campaigns live and connecting automated email pipelines."
-      },
-      {
-        "title": "Support",
-        "desc": "Weekly performance check-ups, keyword adjustments, and budget optimizations."
-      }
+      { "title": "Discovery", "desc": "Auditing network routes, active databases, and user access directories." },
+      { "title": "Planning", "desc": "Defining scanning bounds, test scenarios, and audit methodologies." },
+      { "title": "Design", "desc": "Structuring threat models, network maps, and compliance targets." },
+      { "title": "Development", "desc": "Running diagnostic scans, checking API logic, and executing scripts." },
+      { "title": "Testing", "desc": "Verifying firewall block actions and testing payload injections." },
+      { "title": "Deployment", "desc": "Implementing code fixes, API validation keys, and firewall rules." },
+      { "title": "Support", "desc": "24/7 security log checking, monthly scans, and safety patches." }
     ],
     "techStack": {
-      "frontend": [
-        "Google Analytics",
-        "Google Tag Manager",
-        "Hotjar",
-        "HubSpot"
-      ],
-      "backend": [
-        "SEMrush",
-        "Ahrefs",
-        "Google Keyword Planner"
-      ],
-      "database": [
-        "Mailchimp",
-        "SendGrid",
-        "ActiveCampaign"
-      ],
-      "cloud": [
-        "Meta Ads Manager",
-        "Google Ads Editor",
-        "LinkedIn Campaign Manager"
-      ]
+      "frontend": ["OWASP ZAP", "Burp Suite Professional", "Nmap"],
+      "backend": ["Metasploit Framework", "Wireshark", "Kali Linux Toolchain"],
+      "database": ["SQLmap", "Hydra Bruter", "John the Ripper"],
+      "cloud": ["Cloudflare WAF", "AWS WAF", "AWS GuardDuty", "Let's Encrypt SSL"]
     },
     "relatedProjectIds": [
-      "crm-software"
+      "hospital-management",
+      "inventory-accounting",
+      "payroll-management"
     ],
     "whyChoose": {
-      "team": "Certified search experts and copywriters specializing in enterprise B2B sales growth.",
-      "agile": "Bi-weekly transparent campaign updates and real-time performance reports.",
-      "delivery": "Rigid lead and traffic metrics target projections backed by expert execution.",
-      "support": "Constant checking of ad expenditures and ad creative fresh-ups.",
-      "scale": "Scalable sales funnels built to absorb high visitor traffic spikes."
+      "team": "Certified ethical hackers and security consultants with extensive application safety experience.",
+      "agile": "Prompt testing loops and detailed fix validation reports.",
+      "delivery": "Structured compliance audits backed by certified VAPT document reports.",
+      "support": "Continuous patch checking and vulnerability alert telemetry.",
+      "scale": "High throughput web application firewall grids configured to absorb millions of attacks."
     },
     "metrics": [
-      {
-        "value": "150%",
-        "label": "Average Growth in Organic Search Traffic"
-      },
-      {
-        "value": "4X",
-        "label": "Increase in Lead Form Conversions"
-      },
-      {
-        "value": "35%",
-        "label": "Reduction in Customer Acquisition Cost"
-      },
-      {
-        "value": "98%",
-        "label": "Campaign Retention & Client Satisfaction"
-      }
+      { "value": "100%", "label": "Audit Security Resolution Rate" },
+      { "value": "Zero", "label": "Data Leaks Reported Post Audit" },
+      { "value": "99.9%", "label": "Malicious Threat Block Rate" },
+      { "value": "24/7", "label": "Active Telemetry Monitoring" }
     ],
     "faqs": [
-      {
-        "q": "How long does SEO take to show results?",
-        "a": "Organic SEO is a compounding long-term strategy. Basic indexing updates show within weeks, but competitive keyword gains require 3 to 6 months of active content publishing."
-      },
-      {
-        "q": "Do you manage paid search budgets directly?",
-        "a": "Yes. ZYNITH's certified managers set up target campaigns, track CPC spends, optimize keyword bids, and maximize conversions within your specified budget parameters."
-      },
-      {
-        "q": "Do you design marketing landing pages?",
-        "a": "Yes. Our UI/UX and development teams design high-converting, mobile-responsive landing pages synchronized with your tracking tags."
-      },
-      {
-        "q": "Can you manage B2B LinkedIn campaigns?",
-        "a": "Absolutely. We are B2B experts. We construct laser-targeted B2B campaigns filtering by job title, company size, and specific industrial domains."
-      },
-      {
-        "q": "How do you track campaign success?",
-        "a": "We configure Google Analytics and HubSpot conversion pixels to trace every click from initial impression to final lead registration."
-      }
+      { "q": "What is a VAPT audit?", "a": "VAPT stands for Vulnerability Assessment and Penetration Testing. It is an in-depth security scan and target testing run that uncovers and patches website vulnerabilities before hackers find them." },
+      { "q": "How often should my website be audited?", "a": "We recommend performing full penetration checks at least once a year, or after pushing major feature releases that handle sensitive user transactions." }
     ],
     "portfolio": [
-      {
-        "name": "Real Estate Campaign",
-        "desc": "Organic search engine optimization climbing local rankings for real estate directory directories.",
-        "image": "/images/about_hero.png"
-      },
-      {
-        "name": "Healthcare Marketing",
-        "desc": "Highly targeted social PPC advertising campaigns maximizing hospital clinical bookings and ROI.",
-        "image": "/images/hospital_system.png"
-      },
-      {
-        "name": "E-Commerce SEO",
-        "desc": "Google Ads and keyword indexing audits optimizing e-commerce shopping checkouts.",
-        "image": "/images/inventory_engine.png"
-      }
+      { "name": "Fintech Security Audit", "desc": "Penetration audit securing transaction routers.", "image": "/images/defi_telemetry.png" },
+      { "name": "EHR Application Hardening", "desc": "Vulnerability patch securing patient directories.", "image": "/images/hospital_clinic.png" }
     ]
   },
   {
-    "id": "ai-solutions",
-    "name": "AI Solutions",
-    "heroTitle": "Artificial Intelligence Solutions",
-    "description": "Leverage AI and Machine Learning to automate processes, improve efficiency, and unlock business insights.",
-    "heroImage": "/images/ai_support.png",
+    "id": "web-hosting-services",
+    "name": "Web Hosting Services",
+    "heroTitle": "Reliable & Scalable Web Hosting Services",
+    "description": "Fast and secure hosting solutions, including Shared, VPS, Dedicated Server, and Managed Cloud Hosting with SSL Certificates.",
+    "heroImage": "/images/service_hosting.png",
     "about": {
-      "what": "Custom AI & Machine Learning Solutions involves building GPT-4 based generative frameworks, fine-tuned LLM agents, predictive datasets algorithms, OCR invoice extraction engines, and autonomous support chat handlers.",
-      "why": "Deploying automated generative AI pipelines reduces customer support costs, automates high-volume document reads, models future inventory levels, and uncovers hidden commercial anomalies.",
-      "how": "ZYNITH writes custom AI solutions in Python/FastAPI. We fine-tune LLM networks, connect Qdrant vector databases, construct LangChain retrieval systems, and integrate conversational WhatsApp pipelines."
+      "what": "Custom Web Hosting Services involve setting up secure, sub-second servers, managing VPS configurations, dedicating resources to enterprise directories, and activating SSL validation credentials.",
+      "why": "A professional website requires guaranteed operational uptime, auto-backup configurations, fast SSD read-write rates, and automated security patches to keep loading metrics fast.",
+      "how": "PROFUTURE registers secure servers on AWS and DigitalOcean, configures LiteSpeed/Nginx layers, sets up cPanel/Plesk control panels, and bridges domains with global CDN caches."
     },
     "services": [
-      "Generative AI",
-      "Custom LLM Solutions",
-      "AI Chatbots",
-      "AI Agents",
-      "Predictive Analytics",
-      "Recommendation Systems",
-      "OCR Solutions",
-      "Document Intelligence"
+      "Shared Hosting",
+      "VPS Hosting",
+      "Dedicated Server Hosting",
+      "Cloud Hosting",
+      "Managed Hosting",
+      "Linux Hosting",
+      "Windows Hosting",
+      "Reseller Hosting",
+      "Email Hosting",
+      "Domain Registration",
+      "SSL Certificates"
     ],
     "features": [
       {
-        "title": "Generative AI Agents",
-        "desc": "Fine-tuned autonomous LLM agents trained on corporate files to resolve complex tickets."
+        "title": "SSD Powered Servers",
+        "desc": "Ultra fast NVMe SSD storage configurations guaranteeing sub-second file reads."
       },
       {
-        "title": "Vector Storage retrieval",
-        "desc": "Ultra-fast Qdrant database clusters providing semantic search parameters across documents."
+        "title": "Automated Daily Backups",
+        "desc": "Centralized backup grids archiving database cells and codebases every 24 hours."
       },
       {
-        "title": "Document Intelligence OCR",
-        "desc": "Automated OCR scanners classifying invoices, extracts fields, and logs records in ledgers."
+        "title": "cPanel / Plesk Control",
+        "desc": "Clean and intuitive server dashboard managers tracking CPU resources and email accounts."
       },
       {
-        "title": "Predictive ML Dashboards",
-        "desc": "High-performance analytics engines charting demand forecasts and fraud alert monitors."
+        "title": "99.9% Uptime Guarantee",
+        "desc": "Robust network servers ensuring uninterrupted access to your commercial sites."
       }
     ],
     "process": [
-      {
-        "title": "Discovery",
-        "desc": "Identifying workflow automation targets, data availability, and AI models options."
-      },
-      {
-        "title": "Planning",
-        "desc": "Structuring data retrieval logic, LangChain layers, and dynamic prompt templates."
-      },
-      {
-        "title": "Design",
-        "desc": "Designing responsive chatbot chat boxes and interactive analytics screens."
-      },
-      {
-        "title": "Development",
-        "desc": "Fine-tuning models, connecting vector databases, and constructing FastAPI pipelines."
-      },
-      {
-        "title": "Testing",
-        "desc": "Auditing model hallucination rates, data extraction accuracies, and safety gates."
-      },
-      {
-        "title": "Deployment",
-        "desc": "Deploying containerized AI microservices to secure AWS/Azure systems."
-      },
-      {
-        "title": "Support",
-        "desc": "Continuous model updates, dataset expansions, and checking conversation accuracy logs."
-      }
+      { "title": "Discovery", "desc": "Auditing site files, email quantities, and traffic bandwidth requirements." },
+      { "title": "Planning", "desc": "Selecting hosting tiers, server resources, and database parameters." },
+      { "title": "Design", "desc": "Configuring server directory paths and domain zone registers." },
+      { "title": "Development", "desc": "Migrating site files, establishing email inboxes, and mapping directories." },
+      { "title": "Testing", "desc": "Verifying DNS zone parameters and testing mailbox delivery states." },
+      { "title": "Deployment", "desc": "Activating SSL security certs and routing sites live." },
+      { "title": "Support", "desc": "24/7 server telemetry checks and technical support chats." }
     ],
     "techStack": {
-      "frontend": [
-        "Python",
-        "FastAPI",
-        "LangChain",
-        "OpenAI API"
-      ],
-      "backend": [
-        "PyTorch",
-        "HuggingFace",
-        "TensorFlow",
-        "Scikit-Learn"
-      ],
-      "database": [
-        "Qdrant Vector DB",
-        "PostgreSQL",
-        "Redis",
-        "Elasticsearch"
-      ],
-      "cloud": [
-        "AWS ECS",
-        "SageMaker",
-        "Docker",
-        "LangSmith Analytics"
-      ]
+      "frontend": ["cPanel Control Panel", "Plesk Onyx Dashboard", "WHM Manager"],
+      "backend": ["Nginx Web Server", "Apache HTTPD Engine", "LiteSpeed Server Cache"],
+      "database": ["MySQL Registry", "MariaDB Engine", "phpMyAdmin"],
+      "cloud": ["DigitalOcean Droplets", "AWS Route 53", "Cloudflare SSL", "cPanel DNS Zones"]
     },
     "relatedProjectIds": [
-      "ai-chatbot",
-      "ai-resume-screening",
-      "ai-document-intelligence",
-      "ai-healthcare-assistant",
-      "ai-sales-assistant",
-      "ai-recruitment-platform",
-      "ai-inventory-forecasting",
-      "ai-fraud-detection"
+      "institute-management",
+      "school-erp"
     ],
     "whyChoose": {
-      "team": "Generative AI and LangChain developers specializing in model training and deployment.",
-      "agile": "Regular sprint compiles, prompt experiments, and active UI previews.",
-      "delivery": "On-time delivery of safe models backed by compliance audits.",
-      "support": "Continuous checking of model drift, prompt safety, and accuracy.",
-      "scale": "Scalable vector and API clusters configured to handle thousands of concurrent queries."
+      "team": "Server administrators and cloud experts managing enterprise server setups.",
+      "agile": "Instant activation of hosting instances and site deployment stages.",
+      "delivery": "Guaranteed migration schedules with minimal downtime.",
+      "support": "Live chat developer assistance for server configurations 24/7.",
+      "scale": "Managed VPS structures engineered to handle large volume mail servers."
     },
     "metrics": [
-      {
-        "value": "85%",
-        "label": "Automated Customer Ticket Resolutions"
-      },
-      {
-        "value": "10X",
-        "label": "Increase in Document Processing Speed"
-      },
-      {
-        "value": "98.5%",
-        "label": "Accuracy in Machine Learning Models"
-      },
-      {
-        "value": "50%",
-        "label": "Reduction in Operational Workforce Overhead"
-      }
+      { "value": "99.9%", "label": "Server Network Uptime" },
+      { "value": "100%", "label": "Daily Backup Accuracy" },
+      { "value": "Sub-1s", "label": "Average Page Load State" },
+      { "value": "1000+", "label": "Domains Managed Securely" }
     ],
     "faqs": [
-      {
-        "q": "How secure is my company data when training AI?",
-        "a": "Highly secure. ZYNITH deploys private vector databases and isolated LLM API nodes (or open-source models like LLaMA-3), ensuring that your corporate training data is never shared or used to train public datasets."
-      },
-      {
-        "q": "What is an autonomous AI agent?",
-        "a": "AI agents are active models configured with search tools and data files. They don't just chat—they dynamically resolve multi-step workflows like booking check-ins, searching directories, or updating database records."
-      },
-      {
-        "q": "Can you automate field extraction from invoice PDFs?",
-        "a": "Yes. Our AI Document Intelligence integrates custom OCR models that classify layouts, extract specific line fields with 99.5% accuracy, and log them straight into your accounting ledgers."
-      },
-      {
-        "q": "Do you integrate conversational AI with WhatsApp?",
-        "a": "Yes. We configure direct WhatsApp API gateways, connecting our Generative AI agents to your phone lines to assist customers 24/7."
-      },
-      {
-        "q": "How do you manage AI chatbot hallucinations?",
-        "a": "We apply RAG (Retrieval-Augmented Generation) architectures with strict vector search parameters and safety prompt boundaries, ensuring the model only references verified local company directories."
-      }
+      { "q": "What is Managed Hosting?", "a": "Managed hosting means PROFUTURE handles server setups, database optimizations, backup audits, software updates, and security logs, so you don't need a system admin." },
+      { "q": "Do you offer free SSL certificates?", "a": "Yes. Every hosting account set up by PROFUTURE includes Let's Encrypt SSL certificates to secure database routes." }
     ],
     "portfolio": [
-      {
-        "name": "AI Chatbot Platform",
-        "desc": "Generative OpenAI GPT RAG system resolving complex customer queries via WhatsApp and live chat drawers.",
-        "image": "/images/ai_support.png"
-      },
-      {
-        "name": "AI Resume Screening",
-        "desc": "Autonomous applicant tracking system parses PDF resumes, matches skills, and scores candidates.",
-        "image": "/images/payroll_hub.png"
-      },
-      {
-        "name": "AI Document Intelligence",
-        "desc": "OCR invoice scanner extracting line elements from invoice files and logging ledgers instantly.",
-        "image": "/images/defi_telemetry.png"
-      },
-      {
-        "name": "AI Healthcare Assistant",
-        "desc": "Symptom analyser and automated clinic appointment scheduling pipeline.",
-        "image": "/images/hospital_clinic.png"
-      },
-      {
-        "name": "AI Sales Assistant",
-        "desc": "Lead scoring algorithms triggering automated AWS SES email templates.",
-        "image": "/images/crm_dashboard.png"
-      }
+      { "name": "Managed Cloud VPS Setup", "desc": "SSD cloud server setup with isolated database pools.", "image": "/images/inventory_warehouse.png" },
+      { "name": "Enterprise Mail Servers", "desc": "Managed secure B2B email hosting directory.", "image": "/images/crm_dashboard.png" }
     ]
   }
 ];

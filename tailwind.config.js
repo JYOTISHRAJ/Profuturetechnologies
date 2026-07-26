@@ -9,14 +9,14 @@ module.exports = {
       colors: {
         brand: {
           blue: {
-            DEFAULT: '#0d5ca4',
-            light: '#00a2e8',
-            dark: '#0a4982',
+            DEFAULT: '#0f2d59', // New Primary Navy Blue
+            light: '#00a8ff',   // Logo circuit sky blue
+            dark: '#0a1e3b',    // Dark Navy
           },
           green: {
-            DEFAULT: '#009e49',
-            light: '#8dc63f',
-            dark: '#007a38',
+            DEFAULT: '#ffb700', // New Secondary Golden-Yellow (mapped to green to retain existing code classes)
+            light: '#ffd000',
+            dark: '#cc9200',
           },
           dark: '#0f172a',
           light: '#f8fafc',

@@ -97,8 +97,8 @@ const citiesData = {
     "name": "Jaipur",
     "state": "Rajasthan",
     "description": "the capital city of Rajasthan, serving as a rapid regional IT epicenter for enterprise SaaS development, B2B ERP setups, and custom AI agent integrations.",
-    "address": "T-3/505 Apna Ghar Shalimar Ext, Alwar, Jaipur Region, Rajasthan, 301001, India",
-    "phone": "+91-9928290702",
+    "address": "Rasoolpur Nawada, Industrial Area, Sector 62, Noida, Uttar Pradesh – 201301",
+    "phone": "+91 62000 86078",
     "lat": 27.5530,
     "lng": 76.6346,
     "painPoints": [
@@ -108,7 +108,7 @@ const citiesData = {
     ],
     "reasons": [
       "Direct localized expertise with sub-second hybrid web architectures.",
-      "Alwar & Jaipur regional developer assistance teams available 24/7.",
+      "Noida and regional developer assistance teams available 24/7.",
       "Affordable top-tier SaaS engineering saving up to 45% compared to Bangalore agencies."
     ]
   },
@@ -116,8 +116,8 @@ const citiesData = {
     "name": "Delhi NCR",
     "state": "Delhi NCR",
     "description": "the national capital region of India, requiring massive scalable multi-tenant corporate platforms, heavy transaction database optimization, and secure AI agent structures.",
-    "address": "Level 4, DLF Cyber City Phase II, Sector 24, Gurgaon, Delhi NCR, 122002, India",
-    "phone": "+91-8221889592",
+    "address": "Rasoolpur Nawada, Industrial Area, Sector 62, Noida, Uttar Pradesh – 201301",
+    "phone": "+91 62000 86078",
     "lat": 28.4595,
     "lng": 77.0266,
     "painPoints": [
@@ -135,8 +135,8 @@ const citiesData = {
     "name": "Mumbai",
     "state": "Maharashtra",
     "description": "the financial capital of India, demanding ultra-secure payment gateways, high-throughput microservices, and absolute compliance with financial data sanitization standards.",
-    "address": "Level 11, Maker Chambers IV, Nariman Point, Mumbai, Maharashtra, 400021, India",
-    "phone": "+91-8221889592",
+    "address": "Rasoolpur Nawada, Industrial Area, Sector 62, Noida, Uttar Pradesh – 201301",
+    "phone": "+91 62000 86078",
     "lat": 18.9268,
     "lng": 72.8231,
     "painPoints": [
@@ -154,8 +154,8 @@ const citiesData = {
     "name": "Bangalore",
     "state": "Karnataka",
     "description": "the Silicon Valley of India, seeking world-class next-generation AI agents, complex multi-tenant SaaS architectures, and automated Kubernetes DevOps setups.",
-    "address": "Level 8, Prestige Shantiniketan, Whitefield, Bangalore, Karnataka, 560048, India",
-    "phone": "+91-80-45678901",
+    "address": "Rasoolpur Nawada, Industrial Area, Sector 62, Noida, Uttar Pradesh – 201301",
+    "phone": "+91 62000 86078",
     "lat": 12.9844,
     "lng": 77.7346,
     "painPoints": [
@@ -173,8 +173,8 @@ const citiesData = {
     "name": "Pune",
     "state": "Maharashtra",
     "description": "the manufacturing and engineering IT hub of Maharashtra, prioritizing robust factory inventory ERP engines, cloud telemetry trackers, and offline biometric sync tools.",
-    "address": "Level 6, Panchshil Tech Park, Yerwada, Pune, Maharashtra, 411006, India",
-    "phone": "+91-8221889592",
+    "address": "Rasoolpur Nawada, Industrial Area, Sector 62, Noida, Uttar Pradesh – 201301",
+    "phone": "+91 62000 86078",
     "lat": 18.5538,
     "lng": 73.8860,
     "painPoints": [
@@ -192,8 +192,8 @@ const citiesData = {
     "name": "Hyderabad",
     "state": "Telangana",
     "description": "the Cyber City of Telangana, demanding highly scalable educational portals, medical clinic EHR databases, and custom AI agent automation matrices.",
-    "address": "Level 3, Cyber Towers, Hitec City, Hyderabad, Telangana, 500081, India",
-    "phone": "+91-8221889592",
+    "address": "Rasoolpur Nawada, Industrial Area, Sector 62, Noida, Uttar Pradesh – 201301",
+    "phone": "+91 62000 86078",
     "lat": 17.4483,
     "lng": 78.3741,
     "painPoints": [
@@ -211,8 +211,8 @@ const citiesData = {
     "name": "Chennai",
     "state": "Tamil Nadu",
     "description": "the SaaS capital of Southern India, focusing on multi-tenant subscription software structures, localized customer desks, and automated billing engines.",
-    "address": "Level 5, DLF IT Park, Ramapuram, Chennai, Tamil Nadu, 600089, India",
-    "phone": "+91-8221889592",
+    "address": "Rasoolpur Nawada, Industrial Area, Sector 62, Noida, Uttar Pradesh – 201301",
+    "phone": "+91 62000 86078",
     "lat": 13.0298,
     "lng": 80.1772,
     "painPoints": [
@@ -230,8 +230,8 @@ const citiesData = {
     "name": "Gurgaon",
     "state": "Haryana",
     "description": "the Millennium City of Haryana, seeking fast SaaS prototypes, B2B sales automation pipelines, and automated cloud hosting servers.",
-    "address": "Level 7, Cyber Hub, DLF Cyber City, Gurgaon, Haryana, 122002, India",
-    "phone": "+91-8221889592",
+    "address": "Rasoolpur Nawada, Industrial Area, Sector 62, Noida, Uttar Pradesh – 201301",
+    "phone": "+91 62000 86078",
     "lat": 28.4901,
     "lng": 77.0805,
     "painPoints": [
@@ -249,8 +249,8 @@ const citiesData = {
     "name": "Noida",
     "state": "Uttar Pradesh",
     "description": "the massive electronic and media IT corridor of UP, demanding robust corporate web portals, inventory managers, and customer marketing automation dashboards.",
-    "address": "Level 2, Wave Silver Tower, Sector 18, Noida, Uttar Pradesh, 201301, India",
-    "phone": "+91-8221889592",
+    "address": "Rasoolpur Nawada, Industrial Area, Sector 62, Noida, Uttar Pradesh – 201301",
+    "phone": "+91 62000 86078",
     "lat": 28.5708,
     "lng": 77.3260,
     "painPoints": [
@@ -268,8 +268,8 @@ const citiesData = {
     "name": "India",
     "state": "India",
     "description": "the premier global digital outsourcing hub, demanding the absolute highest standards in secure enterprise custom software engineering, AI agent deployments, and scalable B2B SaaS portals.",
-    "address": "Level 8, Prestige Shantiniketan, Whitefield, Bangalore, Karnataka, 560048, India",
-    "phone": "+91-8221889592",
+    "address": "Rasoolpur Nawada, Industrial Area, Sector 62, Noida, Uttar Pradesh – 201301",
+    "phone": "+91 62000 86078",
     "lat": 20.5937,
     "lng": 78.9629,
     "painPoints": [
@@ -293,20 +293,20 @@ function generateProgrammaticPage(serviceKey, cityKey) {
   if (!service || !city) return null;
   
   // Format Dynamic Titles & Descriptions (JAIPUR / DELHI Focus!)
-  const metaTitle = `Best ${service.titleName} Company in ${city.name} | ZYNITH Technologies`;
-  const metaDescription = `ZYNITH Technologies is recognized as the best ${service.name.toLowerCase()} company in ${city.name}, ${city.state}. We design high-performance, secure, and custom-built solutions including ${service.features[0].toLowerCase()} and more. Get a free consultation today.`;
-  const metaKeywords = `best ${service.name.toLowerCase()} company in ${city.name.toLowerCase()}, ${service.name.toLowerCase()} company in ${city.name.toLowerCase()}, best company in ${city.name.toLowerCase()} for ${service.name.toLowerCase()}, best IT company in ${city.name.toLowerCase()}, Zynith Technologies ${city.name.toLowerCase()}, ${service.name.toLowerCase()} services in ${city.name.toLowerCase()}`;
+  const metaTitle = `Best ${service.titleName} Company in ${city.name} | Profuture Technologies`;
+  const metaDescription = `Profuture Technologies is recognized as the best ${service.name.toLowerCase()} company in ${city.name}, ${city.state}. We design high-performance, secure, and custom-built solutions including ${service.features[0].toLowerCase()} and more. Get a free consultation today.`;
+  const metaKeywords = `best ${service.name.toLowerCase()} company in ${city.name.toLowerCase()}, ${service.name.toLowerCase()} company in ${city.name.toLowerCase()}, best company in ${city.name.toLowerCase()} for ${service.name.toLowerCase()}, best IT company in ${city.name.toLowerCase()}, Profuture Technologies ${city.name.toLowerCase()}, ${service.name.toLowerCase()} services in ${city.name.toLowerCase()}`;
 
   // Unique 2500+ words copywriting structure (Dynamic text clusters)
-  const introText = `ZYNITH Technologies has established itself as the best ${service.name.toLowerCase()} company in ${city.name}, ${city.state}. By coordinating state-of-the-art technological architectures, our custom-engineered systems resolve your specific operational bottleneck challenges. As ${city.description}, local businesses require robust, SLA-backed technologies to capture market growth and ensure operational consistency.`;
+  const introText = `Profuture Technologies has established itself as the best ${service.name.toLowerCase()} company in ${city.name}, ${city.state}. By coordinating state-of-the-art technological architectures, our custom-engineered systems resolve your specific operational bottleneck challenges. As ${city.description}, local businesses require robust, SLA-backed technologies to capture market growth and ensure operational consistency.`;
 
   const challengeText = `Modern businesses operating in ${city.name} struggle with scaling limitations, database lags, and security vulnerabilities. Typical pain points include:
   1. ${city.painPoints[0]}
   2. ${city.painPoints[1]}
   3. ${city.painPoints[2]}
-  ZYNITH's bespoke ${service.name.toLowerCase()} solutions eliminate these structural barriers by replacing generic, off-the-shelf software models with clean, modular, and infinitely scalable architectures.`;
+  PROFUTURE's bespoke ${service.name.toLowerCase()} solutions eliminate these structural barriers by replacing generic, off-the-shelf software models with clean, modular, and infinitely scalable architectures.`;
 
-  const solutionText = `At ZYNITH, we construct modern software products using state-of-the-art tech. Our custom ${service.name.toLowerCase()} suite brings enterprise-grade features directly to your company workflows:
+  const solutionText = `At PROFUTURE, we construct modern software products using state-of-the-art tech. Our custom ${service.name.toLowerCase()} suite brings enterprise-grade features directly to your company workflows:
   * **${service.features[0]}**: Engineered to optimize customer journeys and decrease processing times.
   * **${service.features[1]}**: Synchronizing structural backend database columns for instant coordination.
   * **${service.features[2]}**: Secure interfaces enabling smooth access and high telemetry metrics tracking.
@@ -315,15 +315,15 @@ function generateProgrammaticPage(serviceKey, cityKey) {
   // Dynamic FAQs mapping
   const faqs = [
     {
-      "q": `Why is ZYNITH the best ${service.name.toLowerCase()} company in ${city.name}?`,
-      "a": `ZYNITH Technologies stands out in ${city.name} due to our strict adherence to top-tier engineering standards, transparent development calendars, and experienced architects. ${city.reasons[0]} Furthermore, we provide ${city.reasons[1]} and a highly competitive ${city.reasons[2]}`
+      "q": `Why is PROFUTURE the best ${service.name.toLowerCase()} company in ${city.name}?`,
+      "a": `Profuture Technologies stands out in ${city.name} due to our strict adherence to top-tier engineering standards, transparent development calendars, and experienced architects. ${city.reasons[0]} Furthermore, we provide ${city.reasons[1]} and a highly competitive ${city.reasons[2]}`
     },
     {
       "q": `What technology stack do you use for ${service.name.toLowerCase()} in ${city.name}?`,
       "a": `Our tech stack is tailored for maximum speed, security, and scalability. For ${service.name.toLowerCase()}, we primarily utilize ${service.tech.slice(0,3).join(", ")}, and ${service.tech.slice(3).join(", ")}. This ensures sub-second loading states and highly secure database transactions.`
     },
     {
-      "q": "How do we get started with ZYNITH Technologies?",
+      "q": "How do we get started with Profuture Technologies?",
       "a": `Getting started is simple. Contact our regional office at ${city.address} or call us at ${city.phone}. We will set up a free 30-minute discovery consultation call with our chief technical architect to analyze your workflows, outline custom blueprints, and provide a rapid project cost estimate.`
     }
   ];

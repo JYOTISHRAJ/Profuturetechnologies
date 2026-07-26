@@ -41,7 +41,7 @@ const projects = [
         "Role-based access controls for administrators, faculty, parents, and students.",
         "High-performance timetable auto-scheduling algorithm ensuring zero venue conflicts."
       ],
-      "solutionProvided": "Zynith Technologies engineered a centralized multi-tenant EJS ERP portal. It integrates student admissions portals, automated fee ledgers, digital exam scoring, and a parent communication channel into a unified system with 99.99% operational uptime."
+      "solutionProvided": "Profuture Technologies engineered a centralized multi-tenant EJS ERP portal. It integrates student admissions portals, automated fee ledgers, digital exam scoring, and a parent communication channel into a unified system with 99.99% operational uptime."
     },
     "keyFeatures": [
       {
@@ -70,17 +70,17 @@ const projects = [
       {
         "title": "Automated Fee Invoicing Panel",
         "desc": "A clean dashboard compiling outstanding fee registers and displaying online payment gateways.",
-        "image": "/images/lms_dashboard.png"
+        "image": "/images/inventory_warehouse.png"
       },
       {
         "title": "Conflict-Free Timetable Scheduler",
         "desc": "An interactive master calendar plotting courses, rooms, and instructor availability in real-time.",
-        "image": "/images/about_hero.png"
+        "image": "/images/lms_dashboard.png"
       },
       {
         "title": "Comprehensive Parent portal UI",
         "desc": "Mobile-responsive portal displaying assignments scores, real-time bus tracking, and direct messaging with tutors.",
-        "image": "/images/crm_dashboard.png"
+        "image": "/images/lms_dashboard.png"
       }
     ],
     "benefits": [
@@ -154,7 +154,7 @@ const projects = [
         "Automated medicine reorder triggers within the pharmacy inventory system.",
         "Comprehensive reporting dashboard for clinical audits and insurance claim payouts."
       ],
-      "solutionProvided": "Zynith Technologies delivered a premium Angular/NestJS ecosystem with full HL7 standards compliance. The system bridges outpatient registration directly with pharmacy logs, doctor schedules, and digital insurance reconciliations."
+      "solutionProvided": "Profuture Technologies delivered a premium Angular/NestJS ecosystem with full HL7 standards compliance. The system bridges outpatient registration directly with pharmacy logs, doctor schedules, and digital insurance reconciliations."
     },
     "keyFeatures": [
       {
@@ -188,12 +188,12 @@ const projects = [
       {
         "title": "OPD Appointment Booking",
         "desc": "A scheduling portal showing patient queues, clinical availability slots, and automatic SMS text dispatch logs.",
-        "image": "/images/ai_support.png"
+        "image": "/images/hospital_clinic.png"
       },
       {
         "title": "Pharmacy Dispensing Console",
         "desc": "An interactive pharmacy view matching prescriptions with dynamic inventory storage bins.",
-        "image": "/images/about_hero.png"
+        "image": "/images/inventory_engine.png"
       }
     ],
     "benefits": [
@@ -268,7 +268,7 @@ const projects = [
         "Offline-capable POS tablet support for remote resort dining zones.",
         "Integrated housekeeping portal with instant room cleaning status updates."
       ],
-      "solutionProvided": "Zynith Technologies designed a high-velocity Svelte PMS platform integrated with dynamic channel managers and centralized billing modules. The resort staff coordinates cleaning, reservation edits, and guest onboarding on one dashboard."
+      "solutionProvided": "Profuture Technologies designed a high-velocity Svelte PMS platform integrated with dynamic channel managers and centralized billing modules. The resort staff coordinates cleaning, reservation edits, and guest onboarding on one dashboard."
     },
     "keyFeatures": [
       {
@@ -292,22 +292,22 @@ const projects = [
       {
         "title": "Master Reservation Matrix",
         "desc": "An interactive room calendar highlighting active guest check-ins, reservations, and cleaning schedules.",
-        "image": "/images/hotel_booking.png"
+        "image": "/images/mlm_matrix.png"
       },
       {
         "title": "Integrated Dining POS",
         "desc": "A sleek touch menu showcasing product directories, custom dining table layouts, and room tab charges.",
-        "image": "/images/hotel_system.png"
+        "image": "/images/hotel_booking.png"
       },
       {
         "title": "Mobile Housekeeping Portal",
         "desc": "A responsive cleaning dashboard prioritizing room listings based on expected guest arrivals.",
-        "image": "/images/inventory_engine.png"
+        "image": "/images/hotel_system.png"
       },
       {
         "title": "Tariff Optimization Engine",
         "desc": "A metrics screen displaying dynamically updated room prices, historical occupancy, and competitor trends.",
-        "image": "/images/about_hero.png"
+        "image": "/images/hotel_booking.png"
       }
     ],
     "benefits": [
@@ -382,7 +382,7 @@ const projects = [
         "Automatic generation of dynamic tax invoices and government tax compliance reports.",
         "Centralized vendor communication portal for wholesale order dispatches."
       ],
-      "solutionProvided": "Zynith Technologies engineered a highly scalable Go/React asset hub with real-time barcode syncing. It streamlines stock level entries, automates purchase orders, compiles GST balance sheets, and provides real-time P&L reporting."
+      "solutionProvided": "Profuture Technologies engineered a highly scalable Go/React asset hub with real-time barcode syncing. It streamlines stock level entries, automates purchase orders, compiles GST balance sheets, and provides real-time P&L reporting."
     },
     "keyFeatures": [
       {
@@ -411,17 +411,17 @@ const projects = [
       {
         "title": "Double-Entry Ledger UI",
         "desc": "A clean accounting matrix tracing debits, credits, bank statements, and automated ledger charts.",
-        "image": "/images/inventory_engine.png"
+        "image": "/images/mlm_matrix.png"
       },
       {
         "title": "GST Invoicing Pipeline",
         "desc": "An invoice generator showing custom tax calculations, discount sliders, and automatic PDF dispatch buttons.",
-        "image": "/images/crm_dashboard.png"
+        "image": "/images/inventory_warehouse.png"
       },
       {
         "title": "Vendor Purchase Manager",
         "desc": "A portal tracking active raw material purchase requests, price quotes, and delivery progress lists.",
-        "image": "/images/about_hero.png"
+        "image": "/images/inventory_engine.png"
       }
     ],
     "benefits": [
@@ -496,7 +496,7 @@ const projects = [
         "One-click monthly payrun processor distributing bank files.",
         "Integrated employee self-service page for payslip downloads and tax filings."
       ],
-      "solutionProvided": "Zynith Technologies developed a secure React/Node financial engine featuring automated salary math, biometric syncs, automated leaves calculations, and secure paystub compiles, keeping operations 100% compliant."
+      "solutionProvided": "Profuture Technologies developed a secure React/Node financial engine featuring automated salary math, biometric syncs, automated leaves calculations, and secure paystub compiles, keeping operations 100% compliant."
     },
     "keyFeatures": [
       {
@@ -520,22 +520,22 @@ const projects = [
       {
         "title": "Payrun Master Dashboard",
         "desc": "A dashboard showing total company payroll metrics, active bank distributions progress, and compliance tasks.",
-        "image": "/images/payroll_payslip.png"
+        "image": "/images/payroll_hub.png"
       },
       {
         "title": "Biometric Shift Planner",
         "desc": "A grid mapping employee daily check-in times, overtime details, and automatically generated shift planners.",
-        "image": "/images/payroll_hub.png"
+        "image": "/images/payroll_payslip.png"
       },
       {
         "title": "Tax Bracket Matrix",
         "desc": "A secure portal where accountants modify base formulas, allowances rates, and custom insurance brackets.",
-        "image": "/images/crm_dashboard.png"
+        "image": "/images/payroll_hub.png"
       },
       {
         "title": "Employee self-service UI",
         "desc": "A clean mobile layout where workers view historical payslips, register leaves, and upload tax papers.",
-        "image": "/images/about_hero.png"
+        "image": "/images/payroll_payslip.png"
       }
     ],
     "benefits": [
@@ -577,7 +577,7 @@ const projects = [
     "industry": "Network Marketing",
     "clientType": "International E-Commerce Network",
     "duration": "7 Months",
-    "image": "/images/mlm_matrix.png",
+    "image": "/images/mlm_genealogy.png",
     "techStack": {
       "frontend": [
         "Vue.js",
@@ -610,7 +610,7 @@ const projects = [
         "Flexible configuration dashboard supporting binary, matrix, and unilevel payout plans.",
         "Real-time fraud triggers auditing anomalous purchase orders and commission jumps."
       ],
-      "solutionProvided": "Zynith Technologies delivered a high-performance Go microservices genealogy system. It features interactive D3.js member network charts, instant payment gateways, and automated matrix commission calculators."
+      "solutionProvided": "Profuture Technologies delivered a high-performance Go microservices genealogy system. It features interactive D3.js member network charts, instant payment gateways, and automated matrix commission calculators."
     },
     "keyFeatures": [
       {
@@ -644,12 +644,12 @@ const projects = [
       {
         "title": "Downstream Sales Registry",
         "desc": "A tracking view tracing every product checkout in the genealogy tree and its associated commission path.",
-        "image": "/images/crm_dashboard.png"
+        "image": "/images/mlm_genealogy.png"
       },
       {
         "title": "Genealogy Administration Console",
         "desc": "An admin dashboard where managers toggle binary variables, payouts cycles, and anti-fraud filters.",
-        "image": "/images/about_hero.png"
+        "image": "/images/mlm_genealogy.png"
       }
     ],
     "benefits": [
@@ -671,7 +671,7 @@ const projects = [
       }
     ],
     "testimonial": {
-      "quote": "Our commission processing used to crash the server whenever a major sales event happened. Zynith's Go-based architecture handles over 15,000 parallel transactions without a single hiccup.",
+      "quote": "Our commission processing used to crash the server whenever a major sales event happened. Profuture's Go-based architecture handles over 15,000 parallel transactions without a single hiccup.",
       "clientName": "Carlos Mendez",
       "clientTitle": "Director of Affiliate Sales, Global Direct Sales",
       "avatar": "/images/avatar_carlos.png"
@@ -724,7 +724,7 @@ const projects = [
         "Real-time database synchronizations across inventory logs and ledger balances.",
         "Custom report generator builder allowing managers to compile bespoke metrics charts."
       ],
-      "solutionProvided": "Zynith Technologies engineered a unified NestJS corporate ERP suite. The system compiles sales pipelines, HR attendance, factory inventories, procurement schedules, and balance sheets into a single, secure control dashboard."
+      "solutionProvided": "Profuture Technologies engineered a unified NestJS corporate ERP suite. The system compiles sales pipelines, HR attendance, factory inventories, procurement schedules, and balance sheets into a single, secure control dashboard."
     },
     "keyFeatures": [
       {
@@ -748,7 +748,7 @@ const projects = [
       {
         "title": "Master Suite Control Console",
         "desc": "A command center displaying unified financial indexes, operational alerts, and division metrics graphs.",
-        "image": "/images/crm_dashboard.png"
+        "image": "/images/inventory_engine.png"
       },
       {
         "title": "Procurement Bidding Grid",
@@ -758,12 +758,12 @@ const projects = [
       {
         "title": "Subsidiary Financial Matrix",
         "desc": "A clean accounting board compiling real-time balance sheets, income statements, and tax files across offices.",
-        "image": "/images/payroll_payslip.png"
+        "image": "/images/mlm_matrix.png"
       },
       {
         "title": "Production Line Scheduler",
         "desc": "A timeline chart planning raw material dispatches, production stages, and quality inspection schedules.",
-        "image": "/images/about_hero.png"
+        "image": "/images/inventory_warehouse.png"
       }
     ],
     "benefits": [
@@ -838,7 +838,7 @@ const projects = [
         "Centralized email editor with dynamic merge tags and template variables.",
         "Real-time collaboration panel displaying historical call and email logs."
       ],
-      "solutionProvided": "Zynith Technologies engineered an elegant React sales CRM. The system compiles leads records, scores active engagement metrics, triggers auto-emails via AWS SES, and provides interactive charts for sales forecasting."
+      "solutionProvided": "Profuture Technologies engineered an elegant React sales CRM. The system compiles leads records, scores active engagement metrics, triggers auto-emails via AWS SES, and provides interactive charts for sales forecasting."
     },
     "keyFeatures": [
       {
@@ -867,17 +867,17 @@ const projects = [
       {
         "title": "Lead Profile Ledger",
         "desc": "A centralized customer record compiling historical emails, phone call logs, meeting calendars, and score ratings.",
-        "image": "/images/inventory_warehouse.png"
+        "image": "/images/inventory_engine.png"
       },
       {
         "title": "Email Campaign Designer",
         "desc": "An interface allowing managers to write follow-up campaigns, choose templates, and set delay intervals.",
-        "image": "/images/payroll_payslip.png"
+        "image": "/images/crm_dashboard.png"
       },
       {
         "title": "Forecasting Graph Center",
         "desc": "A reporting panel plotting predicted revenue curves, historical performance, and individual team rankings.",
-        "image": "/images/about_hero.png"
+        "image": "/images/crm_dashboard.png"
       }
     ],
     "benefits": [
@@ -952,7 +952,7 @@ const projects = [
         "Role-based directory displaying direct reporting managers and organizational trees.",
         "Integrated applicant tracker supporting custom interview stages."
       ],
-      "solutionProvided": "Zynith Technologies engineered a modern HRMS platform. It features central talent pipelines, biometric attendance syncs, dynamic 360-degree performance scoring, and secure self-service dashboards."
+      "solutionProvided": "Profuture Technologies engineered a modern HRMS platform. It features central talent pipelines, biometric attendance syncs, dynamic 360-degree performance scoring, and secure self-service dashboards."
     },
     "keyFeatures": [
       {
@@ -976,22 +976,22 @@ const projects = [
       {
         "title": "Talent Acquisition Board",
         "desc": "A recruitment workflow tracking applicants from resume submission to interview levels and final offer letter.",
-        "image": "/images/payroll_payslip.png"
+        "image": "/images/ai_support.png"
       },
       {
         "title": "Biometric Shift Grid",
         "desc": "A calendar grid displaying daily worker shift tallies, absence rates, and automatic leaves balances deductions.",
-        "image": "/images/payroll_hub.png"
+        "image": "/images/payroll_payslip.png"
       },
       {
         "title": "Performance KPI Matrix",
         "desc": "A rating panel showing employee target achievement graphs, manager audits, and peer feedback notes.",
-        "image": "/images/crm_dashboard.png"
+        "image": "/images/mlm_matrix.png"
       },
       {
         "title": "Workforce Directory Tree",
         "desc": "An interactive organizational hierarchy charting reporting flows and department listings.",
-        "image": "/images/about_hero.png"
+        "image": "/images/payroll_payslip.png"
       }
     ],
     "benefits": [
@@ -1064,7 +1064,7 @@ const projects = [
         "Automatic SMS alerts dispatching daily absent notifications to parent phones.",
         "Clean transcripts builder generating state compliance student reports."
       ],
-      "solutionProvided": "Zynith Technologies engineered a highly responsive School ERP. The platform integrates admission forms, fee invoicing pipelines, digital gradebooks, and instant alert logs into a unified, secure web portal."
+      "solutionProvided": "Profuture Technologies engineered a highly responsive School ERP. The platform integrates admission forms, fee invoicing pipelines, digital gradebooks, and instant alert logs into a unified, secure web portal."
     },
     "keyFeatures": [
       {
@@ -1088,22 +1088,22 @@ const projects = [
       {
         "title": "Enrollment Workflow",
         "desc": "An administrative panel showing active student applications, document audits, and classroom assignments.",
-        "image": "/images/education_admissions.png"
+        "image": "/images/ai_support.png"
       },
       {
         "title": "Fee Collection System",
         "desc": "An accounting screen displaying parent invoicing logs, installment status, and online payment feeds.",
-        "image": "/images/lms_dashboard.png"
+        "image": "/images/inventory_warehouse.png"
       },
       {
         "title": "Report Card Builder",
         "desc": "A teacher's console showing exam matrices, auto-compiled grade averages, and remarks boxes.",
-        "image": "/images/about_hero.png"
+        "image": "/images/lms_dashboard.png"
       },
       {
         "title": "Classroom attendance board",
         "desc": "A dashboard showing class check-in status grids and automatic mobile alert dispatch tallies.",
-        "image": "/images/crm_dashboard.png"
+        "image": "/images/defi_telemetry.png"
       }
     ],
     "benefits": [
@@ -1145,7 +1145,7 @@ const projects = [
     "industry": "Manufacturing",
     "clientType": "Global Manufacturing and Electronics Provider",
     "duration": "10 Months",
-    "image": "/images/inventory_engine.png",
+    "image": "/images/inventory_warehouse.png",
     "techStack": {
       "frontend": [
         "Angular",
@@ -1178,7 +1178,7 @@ const projects = [
         "Integrated purchase requisition manager triggering automatic supplier reorders.",
         "Rigid quality control gate system locking failing batches from inventory release."
       ],
-      "solutionProvided": "Zynith Technologies delivered a premium Angular/NestJS factory ERP. The platform integrates BOM planners, real-time IoT logistics triggers, dynamic supplier portals, and quality control logs, ensuring efficient manufacturing cycles."
+      "solutionProvided": "Profuture Technologies delivered a premium Angular/NestJS factory ERP. The platform integrates BOM planners, real-time IoT logistics triggers, dynamic supplier portals, and quality control logs, ensuring efficient manufacturing cycles."
     },
     "keyFeatures": [
       {
@@ -1207,17 +1207,17 @@ const projects = [
       {
         "title": "BOM Recipe Configurator",
         "desc": "An interactive tree builder mapping parts formulas, material waste estimates, and assembly paths.",
-        "image": "/images/inventory_engine.png"
+        "image": "/images/inventory_warehouse.png"
       },
       {
         "title": "WIP Inventory Monitor",
         "desc": "A warehouse dashboard graphing raw materials consumption, active line stock levels, and replenishment points.",
-        "image": "/images/crm_dashboard.png"
+        "image": "/images/inventory_warehouse.png"
       },
       {
         "title": "QA Inspection Dashboard",
         "desc": "A lab console tracking testing checks, batch failure metrics, and digital sign-off locks.",
-        "image": "/images/about_hero.png"
+        "image": "/images/defi_telemetry.png"
       }
     ],
     "benefits": [
@@ -1293,7 +1293,7 @@ const projects = [
         "Under 1.5 seconds average latency for multi-lingual conversational responses.",
         "Robust WhatsApp, Facebook Messenger, and Web-Widget API integrations."
       ],
-      "solutionProvided": "Zynith Technologies engineered a Next.js/FastAPI conversational platform using Retrieval-Augmented Generation (RAG). The chatbot retrieves correct product details from vector indices, resolves common queries, and handshakes live sessions with human support dashboards."
+      "solutionProvided": "Profuture Technologies engineered a Next.js/FastAPI conversational platform using Retrieval-Augmented Generation (RAG). The chatbot retrieves correct product details from vector indices, resolves common queries, and handshakes live sessions with human support dashboards."
     },
     "keyFeatures": [
       {
@@ -1322,17 +1322,17 @@ const projects = [
       {
         "title": "RAG Vector Index Builder",
         "desc": "A management console parsing company policies PDFs, mapping vectors, and showing document update timestamps.",
-        "image": "/images/defi_telemetry.png"
+        "image": "/images/ai_support.png"
       },
       {
         "title": "Live Handoff Workspace",
         "desc": "A support agent dashboard tracking active AI conversations, sentiment alerts, and chat intercept controls.",
-        "image": "/images/fleet_router.png"
+        "image": "/images/ai_support.png"
       },
       {
         "title": "Multilingual Analytics Center",
         "desc": "A metrics dashboard graphing conversation volumes, resolve rates, and customer sentiment stats.",
-        "image": "/images/about_hero.png"
+        "image": "/images/crm_dashboard.png"
       }
     ],
     "benefits": [
@@ -1408,7 +1408,7 @@ const projects = [
         "High-performance worker queue routing ticket notifications to correct support pools.",
         "Dynamic self-service system validating refund and credential change requests."
       ],
-      "solutionProvided": "Zynith Technologies built a reactive AI Customer Support Agent. The platform analyzes incoming tickets, detects client intent and sentiments, auto-resolves common issues (like credential resets and basic troubleshooting), and logs notes in the CRM."
+      "solutionProvided": "Profuture Technologies built a reactive AI Customer Support Agent. The platform analyzes incoming tickets, detects client intent and sentiments, auto-resolves common issues (like credential resets and basic troubleshooting), and logs notes in the CRM."
     },
     "keyFeatures": [
       {
@@ -1437,17 +1437,17 @@ const projects = [
       {
         "title": "Sentiment Analysis Monitor",
         "desc": "A dashboard listing active accounts, showing glowing color codes for frustration levels, and alert triggers.",
-        "image": "/images/defi_telemetry.png"
+        "image": "/images/ai_support.png"
       },
       {
         "title": "Self-Service Settings Workspace",
         "desc": "An admin screen where managers toggle auto-resolve triggers, database sync intervals, and agent scripts.",
-        "image": "/images/fleet_router.png"
+        "image": "/images/payroll_payslip.png"
       },
       {
         "title": "SaaS CRM Pipeline syncs",
         "desc": "A client profile card displaying historical interactions logs, active tickets, and AI resolution rates.",
-        "image": "/images/about_hero.png"
+        "image": "/images/inventory_warehouse.png"
       }
     ],
     "benefits": [
@@ -1523,7 +1523,7 @@ const projects = [
         "Interactive scoring list categorizing candidates from best-match to unqualified.",
         "Seamless integration with enterprise HR databases and applicant tracking systems."
       ],
-      "solutionProvided": "Zynith Technologies engineered a Next.js/Pinecone AI resume screener. The platform extracts applicant details, matches job descriptions via vector embeddings, and generates structured scorecards, saving weeks of manual sorting."
+      "solutionProvided": "Profuture Technologies engineered a Next.js/Pinecone AI resume screener. The platform extracts applicant details, matches job descriptions via vector embeddings, and generates structured scorecards, saving weeks of manual sorting."
     },
     "keyFeatures": [
       {
@@ -1552,17 +1552,17 @@ const projects = [
       {
         "title": "Vector Skill Comparison",
         "desc": "A visual comparison showing required job coordinates, candidate coordinates, and semantic match highlights.",
-        "image": "/images/defi_telemetry.png"
+        "image": "/images/ai_support.png"
       },
       {
         "title": "Generative Candidate Scorecard",
         "desc": "An AI-generated summary showing candidate career achievements, tech fit scorecards, and custom interview questions.",
-        "image": "/images/fleet_router.png"
+        "image": "/images/ai_support.png"
       },
       {
         "title": "OCR Parsing Pipeline",
         "desc": "An administrative screen parsing uploaded candidate documents, displaying text matches, and highlighting parsed nodes.",
-        "image": "/images/about_hero.png"
+        "image": "/images/inventory_warehouse.png"
       }
     ],
     "benefits": [
@@ -1638,7 +1638,7 @@ const projects = [
         "Automated database triggers matching invoice prices with active purchase orders.",
         "Integrated double-entry ledger bookkeeping export system."
       ],
-      "solutionProvided": "Zynith Technologies engineered a React/FastAPI document intelligence platform. It extracts invoice values via OCR, matches payment lines with active purchase orders, detects dynamic anomalies, and routes files to central accounts ledgers."
+      "solutionProvided": "Profuture Technologies engineered a React/FastAPI document intelligence platform. It extracts invoice values via OCR, matches payment lines with active purchase orders, detects dynamic anomalies, and routes files to central accounts ledgers."
     },
     "keyFeatures": [
       {
@@ -1662,22 +1662,22 @@ const projects = [
       {
         "title": "Invoice Ingestion Console",
         "desc": "A dashboard displaying an uploaded PDF invoice on the left and extracted structured JSON values on the right.",
-        "image": "/images/ai_support.png"
+        "image": "/images/inventory_engine.png"
       },
       {
         "title": "Audit Verification Grid",
         "desc": "A comparison screen matching invoice totals, purchase orders, and supplier quotes side-by-side.",
-        "image": "/images/defi_telemetry.png"
+        "image": "/images/inventory_engine.png"
       },
       {
         "title": "Document Classification Matrix",
         "desc": "An admin screen showing processed document volumes, categorized types lists, and extraction accuracies.",
-        "image": "/images/fleet_router.png"
+        "image": "/images/mlm_matrix.png"
       },
       {
         "title": "Accounting Export Panel",
         "desc": "A portal exporting verified invoice totals, supplier ledgers, and dynamic tax sheets to central databases.",
-        "image": "/images/about_hero.png"
+        "image": "/images/inventory_engine.png"
       }
     ],
     "benefits": [
@@ -1719,7 +1719,7 @@ const projects = [
     "industry": "Healthcare",
     "clientType": "Regional Clinics Network",
     "duration": "5 Months",
-    "image": "/images/hospital_system.png",
+    "image": "/images/hospital_clinic.png",
     "techStack": {
       "frontend": [
         "React.js",
@@ -1753,7 +1753,7 @@ const projects = [
         "Clinical symptom triage classifier mapping inputs to medical specializations.",
         "Interactive patient portal allowing scheduling, symptom logging, and EHR lookups."
       ],
-      "solutionProvided": "Zynith Technologies engineered an advanced React/FastAPI clinical assistant. It triages symptoms securely, schedules doctor visits, routes consultations, and matches patient profiles with EHR records, streamlining clinic operations."
+      "solutionProvided": "Profuture Technologies engineered an advanced React/FastAPI clinical assistant. It triages symptoms securely, schedules doctor visits, routes consultations, and matches patient profiles with EHR records, streamlining clinic operations."
     },
     "keyFeatures": [
       {
@@ -1782,17 +1782,17 @@ const projects = [
       {
         "title": "Doctor Scheduling Grid",
         "desc": "A real-time availability chart mapping doctor shifts, patient queues, and automated booking updates.",
-        "image": "/images/hospital_system.png"
+        "image": "/images/payroll_payslip.png"
       },
       {
         "title": "Patient EHR Profile",
         "desc": "A secure medical page displaying a patient's historical diagnoses, vitals progress, and prescription lists.",
-        "image": "/images/ai_support.png"
+        "image": "/images/hospital_system.png"
       },
       {
         "title": "Clinics Management Dashboard",
         "desc": "A master dashboard graphing total outpatient volumes, average waiting times, and consultation metrics.",
-        "image": "/images/about_hero.png"
+        "image": "/images/hospital_clinic.png"
       }
     ],
     "benefits": [
@@ -1834,7 +1834,7 @@ const projects = [
     "industry": "Corporate / Sales",
     "clientType": "Enterprise Tech Sales Network",
     "duration": "4 Months",
-    "image": "/images/ai_support.png",
+    "image": "/images/crm_dashboard.png",
     "techStack": {
       "frontend": [
         "Next.js",
@@ -1868,7 +1868,7 @@ const projects = [
         "High-performance generation pipeline writing outreach emails via LLMs.",
         "Seamless API syncs exporting deal updates directly to central CRM databases."
       ],
-      "solutionProvided": "Zynith Technologies engineered an elegant Next.js/FastAPI sales copilot. The assistant analyzes prospect profiles, scores conversion likelihood, writes custom outreach sequences, and syncs updates with lead databases."
+      "solutionProvided": "Profuture Technologies engineered an elegant Next.js/FastAPI sales copilot. The assistant analyzes prospect profiles, scores conversion likelihood, writes custom outreach sequences, and syncs updates with lead databases."
     },
     "keyFeatures": [
       {
@@ -1892,22 +1892,22 @@ const projects = [
       {
         "title": "Sales Assistant Command Center",
         "desc": "A command center displaying scored prospects leaderboards, conversion metrics, and email conversion graphs.",
-        "image": "/images/ai_support.png"
+        "image": "/images/crm_dashboard.png"
       },
       {
         "title": "Prospect Insight Ledger",
         "desc": "A profile page highlighting collected target data, scoring metrics, and key prospect milestones.",
-        "image": "/images/defi_telemetry.png"
+        "image": "/images/inventory_engine.png"
       },
       {
         "title": "AI Campaign Designer",
         "desc": "An interface displaying generated email drafts, customization sliders, and automated scheduling controls.",
-        "image": "/images/fleet_router.png"
+        "image": "/images/crm_dashboard.png"
       },
       {
         "title": "CRM Sync Panel",
         "desc": "A dashboard tracking successful data exports, updated pipeline logs, and outreach records.",
-        "image": "/images/about_hero.png"
+        "image": "/images/inventory_warehouse.png"
       }
     ],
     "benefits": [
@@ -1983,7 +1983,7 @@ const projects = [
         "ATS scanner parsing candidate resumes and matching skill sets dynamically.",
         "Dynamic calendar sync mapping availability across popular email systems."
       ],
-      "solutionProvided": "Zynith Technologies engineered a modern React recruitment assistant. The platform scans candidate profiles, matches required job skills, coordinates team interview schedules, and archives feedback, making hiring 3X faster."
+      "solutionProvided": "Profuture Technologies engineered a modern React recruitment assistant. The platform scans candidate profiles, matches required job skills, coordinates team interview schedules, and archives feedback, making hiring 3X faster."
     },
     "keyFeatures": [
       {
@@ -2007,22 +2007,22 @@ const projects = [
       {
         "title": "Candidate Evaluation Dashboard",
         "desc": "A command center displaying applicant pipelines, overall skill matches, and team interview stages.",
-        "image": "/images/ai_support.png"
+        "image": "/images/inventory_warehouse.png"
       },
       {
         "title": "Vector Tech Comparison",
         "desc": "A comparison screen plotting required job criteria, candidate coordinates, and semantic skill match highlights.",
-        "image": "/images/defi_telemetry.png"
+        "image": "/images/ai_support.png"
       },
       {
         "title": "Interview Scheduling Grid",
         "desc": "A calendar grid showing recruiter availability, booking slots, and automated notification logs.",
-        "image": "/images/fleet_router.png"
+        "image": "/images/hotel_booking.png"
       },
       {
         "title": "Recruiters Review Portal",
         "desc": "A review board listing interview logs, average candidate ratings, and recommendation scores.",
-        "image": "/images/about_hero.png"
+        "image": "/images/ai_support.png"
       }
     ],
     "benefits": [
@@ -2098,7 +2098,7 @@ const projects = [
         "Predictive regression algorithms forecasting commercial growth paths.",
         "Custom metrics dashboard creator for corporate operations audits."
       ],
-      "solutionProvided": "Zynith Technologies engineered a NestJS predictive BI dashboard. The engine connects with active company databases, runs predictive regressions, and plots interactive trend charts, making forecasting 5X quicker."
+      "solutionProvided": "Profuture Technologies engineered a NestJS predictive BI dashboard. The engine connects with active company databases, runs predictive regressions, and plots interactive trend charts, making forecasting 5X quicker."
     },
     "keyFeatures": [
       {
@@ -2122,7 +2122,7 @@ const projects = [
       {
         "title": "BI Command Center",
         "desc": "A command center displaying unified financial forecasts, forecast accuracy ratings, and active KPI grids.",
-        "image": "/images/ai_support.png"
+        "image": "/images/inventory_engine.png"
       },
       {
         "title": "Regression Model Designer",
@@ -2132,12 +2132,12 @@ const projects = [
       {
         "title": "Forecasting Graph Center",
         "desc": "A reporting panel plotting predicted revenue curves, historical performance, and individual team rankings.",
-        "image": "/images/fleet_router.png"
+        "image": "/images/defi_telemetry.png"
       },
       {
         "title": "Analytics Export Panel",
         "desc": "A portal exporting verified analytics, forecast sheets, and dynamic tax files straight to central databases.",
-        "image": "/images/about_hero.png"
+        "image": "/images/defi_telemetry.png"
       }
     ],
     "benefits": [
@@ -2179,7 +2179,7 @@ const projects = [
     "industry": "Retail / Manufacturing",
     "clientType": "Global Logistics Enterprise",
     "duration": "6 Months",
-    "image": "/images/fleet_router.png",
+    "image": "/images/inventory_engine.png",
     "techStack": {
       "frontend": [
         "React.js",
@@ -2212,7 +2212,7 @@ const projects = [
         "Neural network forecasting models predicting product demand trends.",
         "Centralized purchase manager triggering automatic stock dispatches."
       ],
-      "solutionProvided": "Zynith Technologies engineered a Next.js/FastAPI inventory forecaster. The system tracks sales metrics, applies neural network forecasting models, triggers automated supply dispatches, and minimizes stockouts by 80%."
+      "solutionProvided": "Profuture Technologies engineered a Next.js/FastAPI inventory forecaster. The system tracks sales metrics, applies neural network forecasting models, triggers automated supply dispatches, and minimizes stockouts by 80%."
     },
     "keyFeatures": [
       {
@@ -2236,22 +2236,22 @@ const projects = [
       {
         "title": "Inventory Forecasting Dashboard",
         "desc": "A command center displaying active stock demand graphs, restocking parameters, and active inventory levels.",
-        "image": "/images/ai_support.png"
+        "image": "/images/inventory_engine.png"
       },
       {
         "title": "Neural Model Configurator",
         "desc": "An interface displaying predictive regression parameters, custom filters, and model training progress indicators.",
-        "image": "/images/defi_telemetry.png"
+        "image": "/images/inventory_engine.png"
       },
       {
         "title": "Stock Optimization Matrix",
         "desc": "A dashboard showing product lists, automated replenishment points, and average storage times.",
-        "image": "/images/fleet_router.png"
+        "image": "/images/mlm_matrix.png"
       },
       {
         "title": "Logistics Sync Console",
         "desc": "A command center displaying shipment transit paths, delivery metrics, and real-time transit telemetry.",
-        "image": "/images/about_hero.png"
+        "image": "/images/inventory_engine.png"
       }
     ],
     "benefits": [
@@ -2327,7 +2327,7 @@ const projects = [
         "Neural network fraud classifiers evaluating transactional histories.",
         "Centralized alert portal dispatching real-time notification alerts."
       ],
-      "solutionProvided": "Zynith Technologies engineered a secure React/FastAPI fraud detector. The system logs transactional metrics, scores fraud risk in under 10ms, blocks suspicious dispatches, and triggers real-time alerts, reducing disputes by 95%."
+      "solutionProvided": "Profuture Technologies engineered a secure React/FastAPI fraud detector. The system logs transactional metrics, scores fraud risk in under 10ms, blocks suspicious dispatches, and triggers real-time alerts, reducing disputes by 95%."
     },
     "keyFeatures": [
       {
@@ -2351,7 +2351,7 @@ const projects = [
       {
         "title": "Fraud Detection Dashboard",
         "desc": "A command center displaying active transaction queues, average transaction risks, and security stats.",
-        "image": "/images/ai_support.png"
+        "image": "/images/defi_telemetry.png"
       },
       {
         "title": "Risk Scorecard Builder",
@@ -2361,12 +2361,12 @@ const projects = [
       {
         "title": "Transaction Audit Portal",
         "desc": "A review board listing transaction details, risk levels, and auditor audit controls.",
-        "image": "/images/fleet_router.png"
+        "image": "/images/defi_telemetry.png"
       },
       {
         "title": "Security Export Panel",
         "desc": "A portal exporting verified transaction logs, supplier ledgers, and dynamic tax files straight to central databases.",
-        "image": "/images/about_hero.png"
+        "image": "/images/inventory_engine.png"
       }
     ],
     "benefits": [

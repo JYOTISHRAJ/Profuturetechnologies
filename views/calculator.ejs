@@ -8,11 +8,11 @@
 
   <!-- 1. Hero / Title Section -->
   <section class="relative py-20 bg-white overflow-hidden border-b border-slate-100">
-    <div class="absolute top-0 right-0 -z-10 w-[50%] h-[500px] bg-gradient-to-b from-[#0D6EFD]/5 to-transparent rounded-full blur-3xl"></div>
+    <div class="absolute top-0 right-0 -z-10 w-[50%] h-[500px] bg-gradient-to-b from-[#0f2d59]/5 to-transparent rounded-full blur-3xl"></div>
     <div class="absolute bottom-0 left-0 -z-10 w-[40%] h-[400px] bg-gradient-to-t from-[#6F42C1]/5 to-transparent rounded-full blur-3xl"></div>
 
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
-      <span class="inline-flex items-center space-x-2 bg-gradient-to-r from-[#0D6EFD]/10 to-[#6F42C1]/10 px-3.5 py-1.5 rounded-full text-xs font-bold text-[#0D6EFD] tracking-wide font-outfit">
+      <span class="inline-flex items-center space-x-2 bg-gradient-to-r from-[#0f2d59]/10 to-[#6F42C1]/10 px-3.5 py-1.5 rounded-full text-xs font-bold text-[#0f2d59] tracking-wide font-outfit">
         <span>Interactive SEO Tools</span>
         <span class="text-slate-300">•</span>
         <span>Sub-second Client Estimation</span>
@@ -21,7 +21,7 @@
       <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight font-outfit">
         <%= calcTitle %>
       </h1>
-      <div class="w-16 h-1 bg-gradient-to-r from-[#0D6EFD] to-[#6F42C1] rounded mx-auto"></div>
+      <div class="w-16 h-1 bg-gradient-to-r from-[#0f2d59] to-[#6F42C1] rounded mx-auto"></div>
       
       <p class="text-slate-500 text-sm sm:text-base leading-relaxed font-semibold max-w-2xl mx-auto">
         Adjust the operational sliding meters to get an instant, SLA-compliant timeline and cost blueprint estimation.
@@ -37,7 +37,7 @@
         
         <!-- Left Side: Interactive Sliding Controllers -->
         <div class="lg:col-span-7 bg-white border border-slate-200/60 p-6 sm:p-10 rounded-3xl shadow-sm space-y-8">
-          <h2 class="text-xl font-bold text-slate-900 font-outfit border-l-4 border-[#0D6EFD] pl-3.5">Calculator Parameters</h2>
+          <h2 class="text-xl font-bold text-slate-900 font-outfit border-l-4 border-[#0f2d59] pl-3.5">Calculator Parameters</h2>
           
           <% if (calculatorId === 'software-cost-calculator') { %>
             <!-- Software Cost Calculator Inputs -->
@@ -46,9 +46,9 @@
               <div class="space-y-2">
                 <div class="flex justify-between text-xs sm:text-sm font-bold">
                   <label for="softwareScope">Project Scope (Complexity)</label>
-                  <span id="scopeValue" class="text-[#0D6EFD]">Medium Core SaaS</span>
+                  <span id="scopeValue" class="text-[#0f2d59]">Medium Core SaaS</span>
                 </div>
-                <input type="range" id="softwareScope" min="1" max="3" value="2" class="w-full h-2 bg-slate-100 rounded-lg appearance-none cursor-pointer accent-[#0D6EFD]" oninput="updateSoftwareCalc()">
+                <input type="range" id="softwareScope" min="1" max="3" value="2" class="w-full h-2 bg-slate-100 rounded-lg appearance-none cursor-pointer accent-[#0f2d59]" oninput="updateSoftwareCalc()">
                 <div class="flex justify-between text-[10px] text-slate-400 font-bold uppercase">
                   <span>MVP Sandbox</span>
                   <span>Core SaaS Suite</span>
@@ -74,9 +74,9 @@
               <div class="space-y-2">
                 <div class="flex justify-between text-xs sm:text-sm font-bold">
                   <label for="softwareIntegrations">Database Integrations</label>
-                  <span id="integrationValue" class="text-[#0D6EFD]">3 to 5 APIs Hub</span>
+                  <span id="integrationValue" class="text-[#0f2d59]">3 to 5 APIs Hub</span>
                 </div>
-                <input type="range" id="softwareIntegrations" min="1" max="3" value="2" class="w-full h-2 bg-slate-100 rounded-lg appearance-none cursor-pointer accent-[#0D6EFD]" oninput="updateSoftwareCalc()">
+                <input type="range" id="softwareIntegrations" min="1" max="3" value="2" class="w-full h-2 bg-slate-100 rounded-lg appearance-none cursor-pointer accent-[#0f2d59]" oninput="updateSoftwareCalc()">
                 <div class="flex justify-between text-[10px] text-slate-400 font-bold uppercase">
                   <span>Isolated DB Only</span>
                   <span>3-5 Integrations Hub</span>
@@ -91,9 +91,9 @@
               <div class="space-y-2">
                 <div class="flex justify-between text-xs sm:text-sm font-bold">
                   <label for="erpStaff">Active Corporate Employees</label>
-                  <span id="staffValue" class="text-[#0D6EFD]">150 Team Members</span>
+                  <span id="staffValue" class="text-[#0f2d59]">150 Team Members</span>
                 </div>
-                <input type="range" id="erpStaff" min="10" max="1000" value="150" class="w-full h-2 bg-slate-100 rounded-lg appearance-none cursor-pointer accent-[#0D6EFD]" oninput="updateErpCalc()">
+                <input type="range" id="erpStaff" min="10" max="1000" value="150" class="w-full h-2 bg-slate-100 rounded-lg appearance-none cursor-pointer accent-[#0f2d59]" oninput="updateErpCalc()">
                 <div class="flex justify-between text-[10px] text-slate-400 font-bold uppercase">
                   <span>10 Staff</span>
                   <span>500 Staff</span>
@@ -122,9 +122,9 @@
               <div class="space-y-2">
                 <div class="flex justify-between text-xs sm:text-sm font-bold">
                   <label for="aiAgents">Autonomous AI Agents</label>
-                  <span id="agentsValue" class="text-[#0D6EFD]">3 Active Agents</span>
+                  <span id="agentsValue" class="text-[#0f2d59]">3 Active Agents</span>
                 </div>
-                <input type="range" id="aiAgents" min="1" max="10" value="3" class="w-full h-2 bg-slate-100 rounded-lg appearance-none cursor-pointer accent-[#0D6EFD]" oninput="updateAiCalc()">
+                <input type="range" id="aiAgents" min="1" max="10" value="3" class="w-full h-2 bg-slate-100 rounded-lg appearance-none cursor-pointer accent-[#0f2d59]" oninput="updateAiCalc()">
                 <div class="flex justify-between text-[10px] text-slate-400 font-bold uppercase">
                   <span>1 Agent</span>
                   <span>5 Agents</span>
@@ -149,7 +149,7 @@
         </div>
 
         <!-- Right Side: Real-Time Results Metrics -->
-        <div class="lg:col-span-5 bg-gradient-to-br from-[#0D6EFD] to-[#6F42C1] rounded-3xl p-8 text-white relative overflow-hidden shadow-xl">
+        <div class="lg:col-span-5 bg-gradient-to-br from-[#0f2d59] to-[#6F42C1] rounded-3xl p-8 text-white relative overflow-hidden shadow-xl">
           <div class="absolute -top-12 -left-12 w-32 h-32 bg-white/10 rounded-full blur-2xl"></div>
           <div class="absolute -bottom-16 -right-16 w-44 h-44 bg-white/10 rounded-full blur-2xl"></div>
           
@@ -280,7 +280,7 @@
     "operatingSystem": "All modern browsers",
     "browserRequirements": "Requires HTML5, Javascript Enabled",
     "author": {
-      "@id": "https://zynithtechnologies.com/#organization"
+      "@id": "https://profuturetechnologies.in/#organization"
     }
   }
   </script>
@@ -294,13 +294,13 @@
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://zynithtechnologies.com"
+        "item": "https://profuturetechnologies.in"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Tools",
-        "item": "https://zynithtechnologies.com"
+        "item": "https://profuturetechnologies.in"
       },
       {
         "@type": "ListItem",

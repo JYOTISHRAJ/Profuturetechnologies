@@ -9,20 +9,20 @@
   <!-- 1. Hero Section -->
   <section class="relative py-20 bg-white overflow-hidden border-b border-slate-100">
     <!-- Blue-Purple Ambient Glow Backgrounds -->
-    <div class="absolute top-0 right-0 -z-10 w-[50%] h-[500px] bg-gradient-to-b from-[#0D6EFD]/5 to-transparent rounded-full blur-3xl animate-pulse-glow"></div>
+    <div class="absolute top-0 right-0 -z-10 w-[50%] h-[500px] bg-gradient-to-b from-[#0f2d59]/5 to-transparent rounded-full blur-3xl animate-pulse-glow"></div>
     <div class="absolute bottom-0 left-0 -z-10 w-[40%] h-[400px] bg-gradient-to-t from-[#6F42C1]/5 to-transparent rounded-full blur-3xl"></div>
 
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
-      <span class="inline-flex items-center space-x-2 bg-gradient-to-r from-[#0D6EFD]/10 to-[#6F42C1]/10 px-3.5 py-1.5 rounded-full text-xs font-bold text-[#0D6EFD] tracking-wide font-outfit">
+      <span class="inline-flex items-center space-x-2 bg-gradient-to-r from-[#0f2d59]/10 to-[#6F42C1]/10 px-3.5 py-1.5 rounded-full text-xs font-bold text-[#0f2d59] tracking-wide font-outfit">
         <span>Knowledge Hub</span>
         <span class="text-slate-300">•</span>
         <span>Insights & Deep Dives</span>
       </span>
 
       <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight font-outfit">
-        The ZYNITH <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#0D6EFD] to-[#6F42C1]">Engineering Blog</span>
+        The PROFUTURE <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#0f2d59] to-[#6F42C1]">Engineering Blog</span>
       </h1>
-      <div class="w-16 h-1 bg-gradient-to-r from-[#0D6EFD] to-[#6F42C1] rounded mx-auto"></div>
+      <div class="w-16 h-1 bg-gradient-to-r from-[#0f2d59] to-[#6F42C1] rounded mx-auto"></div>
       
       <p class="text-slate-500 text-sm sm:text-base leading-relaxed font-semibold max-w-2xl mx-auto">
         Deep technical articles, architectural blueprints, and performance guides written by our core engineering squads.
@@ -43,7 +43,7 @@
             </svg>
           </span>
           <input type="text" placeholder="Search technical articles..." class="w-full pl-3 pr-4 py-2 text-sm text-slate-700 bg-transparent placeholder-slate-400 focus:outline-none font-semibold">
-          <button class="bg-[#0D6EFD] hover:bg-[#0D6EFD]/95 text-white text-xs font-bold px-6 py-2.5 rounded-xl transition-all duration-300">
+          <button class="bg-[#0f2d59] hover:bg-[#0f2d59]/95 text-white text-xs font-bold px-6 py-2.5 rounded-xl transition-all duration-300">
             Search
           </button>
         </div>
@@ -52,16 +52,16 @@
       <!-- Main Articles Grid -->
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
         <% blogs.forEach(blog => { %>
-          <article class="bg-white rounded-3xl p-6 border border-slate-200/60 shadow-sm flex flex-col justify-between hover:-translate-y-1 hover:shadow-md hover:border-[#0D6EFD]/25 transition-all duration-300 group">
+          <article class="bg-white rounded-3xl p-6 border border-slate-200/60 shadow-sm flex flex-col justify-between hover:-translate-y-1 hover:shadow-md hover:border-[#0f2d59]/25 transition-all duration-300 group">
             <div class="space-y-4">
               <!-- Meta Row -->
               <div class="flex items-center justify-between text-xs font-bold font-outfit">
-                <span class="text-[#0D6EFD] bg-[#0D6EFD]/5 px-3 py-1 rounded-full"><%= blog.category %></span>
+                <span class="text-[#0f2d59] bg-[#0f2d59]/5 px-3 py-1 rounded-full"><%= blog.category %></span>
                 <span class="text-slate-400"><%= blog.date %></span>
               </div>
 
               <!-- Title -->
-              <h3 class="text-lg sm:text-xl font-bold text-slate-900 font-outfit leading-tight group-hover:text-[#0D6EFD] transition-colors duration-300">
+              <h3 class="text-lg sm:text-xl font-bold text-slate-900 font-outfit leading-tight group-hover:text-[#0f2d59] transition-colors duration-300">
                 <a href="/blog/<%= blog.slug %>"><%= blog.title %></a>
               </h3>
 

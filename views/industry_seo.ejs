@@ -9,7 +9,7 @@
   <!-- 1. Hero Section -->
   <section class="relative py-20 bg-white overflow-hidden border-b border-slate-100">
     <!-- Blue-Purple Ambient Glow Backgrounds -->
-    <div class="absolute top-0 right-0 -z-10 w-[50%] h-[500px] bg-gradient-to-b from-[#0D6EFD]/5 to-transparent rounded-full blur-3xl animate-pulse-glow"></div>
+    <div class="absolute top-0 right-0 -z-10 w-[50%] h-[500px] bg-gradient-to-b from-[#0f2d59]/5 to-transparent rounded-full blur-3xl animate-pulse-glow"></div>
     <div class="absolute bottom-0 left-0 -z-10 w-[40%] h-[400px] bg-gradient-to-t from-[#6F42C1]/5 to-transparent rounded-full blur-3xl"></div>
 
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -17,7 +17,7 @@
         
         <!-- Hero Left Side -->
         <div class="lg:col-span-7 space-y-6 text-left">
-          <span class="inline-flex items-center space-x-2 bg-gradient-to-r from-[#0D6EFD]/10 to-[#6F42C1]/10 px-3.5 py-1.5 rounded-full text-xs font-bold text-[#0D6EFD] tracking-wide font-outfit">
+          <span class="inline-flex items-center space-x-2 bg-gradient-to-r from-[#0f2d59]/10 to-[#6F42C1]/10 px-3.5 py-1.5 rounded-full text-xs font-bold text-[#0f2d59] tracking-wide font-outfit">
             <span>Industry Verticals</span>
             <span class="text-slate-300">•</span>
             <span><%= industry.name %> Segment</span>
@@ -26,7 +26,7 @@
           <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight font-outfit">
             <%= industry.heroTitle %>
           </h1>
-          <div class="w-16 h-1 bg-gradient-to-r from-[#0D6EFD] to-[#6F42C1] rounded"></div>
+          <div class="w-16 h-1 bg-gradient-to-r from-[#0f2d59] to-[#6F42C1] rounded"></div>
           
           <p class="text-slate-500 text-sm sm:text-base leading-relaxed font-semibold">
             <%= industry.introText %>
@@ -46,7 +46,7 @@
 
           <!-- Dual CTA Buttons -->
           <div class="flex flex-col sm:flex-row items-center gap-4 pt-2">
-            <a href="/contact" class="flex items-center justify-center space-x-2 bg-[#0D6EFD] hover:bg-[#0D6EFD]/95 text-white text-base font-semibold px-7 py-3.5 rounded-lg transition-all duration-300 hover:shadow-lg hover:shadow-[#0D6EFD]/20 group w-full sm:w-auto">
+            <a href="/contact" class="flex items-center justify-center space-x-2 bg-[#0f2d59] hover:bg-[#0f2d59]/95 text-white text-base font-semibold px-7 py-3.5 rounded-lg transition-all duration-300 hover:shadow-lg hover:shadow-[#0f2d59]/20 group w-full sm:w-auto">
               <span>Get Free Consultation</span>
               <span class="flex items-center justify-center bg-white/10 w-5 h-5 rounded-full text-white transition-transform duration-300 group-hover:translate-x-1">
                 <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
@@ -67,9 +67,29 @@
 
         <!-- Hero Right Side -->
         <div class="lg:col-span-5 relative">
-          <div class="absolute -inset-1 bg-gradient-to-r from-[#0D6EFD] to-[#6F42C1] rounded-3xl blur opacity-20 -z-10"></div>
+          <div class="absolute -inset-1 bg-gradient-to-r from-[#0f2d59] to-[#6F42C1] rounded-3xl blur opacity-20 -z-10"></div>
           <div class="bg-white rounded-3xl border border-slate-200/60 p-2 shadow-premium overflow-hidden aspect-[1.6/1]">
-            <img src="/images/crm_dashboard_light.png" alt="<%= industry.name %> Dashboard Mockup" class="w-full h-full object-cover rounded-2xl" decoding="async">
+            <% 
+              let industryImage = "/images/crm_dashboard.png";
+              if (industry.id === 'healthcare') {
+                industryImage = "/images/hospital_system.png";
+              } else if (industry.id === 'education') {
+                industryImage = "/images/lms_dashboard.png";
+              } else if (industry.id === 'fintech') {
+                industryImage = "/images/defi_telemetry.png";
+              } else if (industry.id === 'logistics') {
+                industryImage = "/images/fleet_router.png";
+              } else if (industry.id === 'manufacturing') {
+                industryImage = "/images/inventory_warehouse.png";
+              } else if (industry.id === 'retail') {
+                industryImage = "/images/inventory_engine.png";
+              } else if (industry.id === 'e-commerce') {
+                industryImage = "/images/food_delivery_app.png";
+              } else if (industry.id === 'travel') {
+                industryImage = "/images/hotel_system.png";
+              }
+            %>
+            <img src="<%= industryImage %>" alt="<%= industry.name %> Dashboard Mockup" class="w-full h-full object-cover rounded-2xl" decoding="async">
           </div>
         </div>
 
@@ -83,16 +103,16 @@
       
       <!-- Section Header -->
       <div class="text-center max-w-3xl mx-auto space-y-4">
-        <span class="text-xs font-bold uppercase tracking-widest text-[#0D6EFD] block">ABOUT THE SERVICE</span>
+        <span class="text-xs font-bold uppercase tracking-widest text-[#0f2d59] block">ABOUT THE SERVICE</span>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 font-outfit">Accelerating Industry Operations</h2>
-        <div class="w-12 h-1 bg-gradient-to-r from-[#0D6EFD] to-[#6F42C1] rounded mx-auto"></div>
+        <div class="w-12 h-1 bg-gradient-to-r from-[#0f2d59] to-[#6F42C1] rounded mx-auto"></div>
       </div>
 
       <!-- About Details Grid -->
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
         <!-- What -->
         <div class="bg-slate-50 border border-slate-200/70 p-8 rounded-3xl space-y-4">
-          <h3 class="text-lg font-bold text-slate-900 font-outfit border-l-4 border-[#0D6EFD] pl-3.5">What is the Service?</h3>
+          <h3 class="text-lg font-bold text-slate-900 font-outfit border-l-4 border-[#0f2d59] pl-3.5">What is the Service?</h3>
           <p class="text-slate-500 text-xs sm:text-sm leading-relaxed font-semibold"><%= industry.about.what %></p>
         </div>
         <!-- Why -->
@@ -102,7 +122,7 @@
         </div>
         <!-- How -->
         <div class="bg-slate-50 border border-slate-200/70 p-8 rounded-3xl space-y-4">
-          <h3 class="text-lg font-bold text-slate-900 font-outfit border-l-4 border-[#0D6EFD] pl-3.5">How ZYNITH Delivers It</h3>
+          <h3 class="text-lg font-bold text-slate-900 font-outfit border-l-4 border-[#0f2d59] pl-3.5">How PROFUTURE Delivers It</h3>
           <p class="text-slate-500 text-xs sm:text-sm leading-relaxed font-semibold"><%= industry.about.how %></p>
         </div>
       </div>
@@ -118,17 +138,17 @@
       <div class="text-center max-w-3xl mx-auto space-y-4">
         <span class="text-xs font-bold uppercase tracking-widest text-[#6F42C1] block">CAPABILITIES</span>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 font-outfit">Core Engineering Features</h2>
-        <div class="w-12 h-1 bg-gradient-to-r from-[#0D6EFD] to-[#6F42C1] rounded mx-auto"></div>
+        <div class="w-12 h-1 bg-gradient-to-r from-[#0f2d59] to-[#6F42C1] rounded mx-auto"></div>
       </div>
 
       <!-- Feature grid -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
         <% industry.features.forEach(feat => { %>
-          <div class="bg-white rounded-2xl p-7 border border-slate-200/60 shadow-sm flex flex-col justify-between hover:-translate-y-1 hover:shadow-md hover:border-[#0D6EFD]/25 transition-all duration-300 group">
+          <div class="bg-white rounded-2xl p-7 border border-slate-200/60 shadow-sm flex flex-col justify-between hover:-translate-y-1 hover:shadow-md hover:border-[#0f2d59]/25 transition-all duration-300 group">
             <div class="space-y-4">
               <!-- Icon Container -->
-              <span class="w-11 h-11 rounded-xl bg-[#0D6EFD]/10 text-[#0D6EFD] flex items-center justify-center font-bold text-lg group-hover:scale-105 transition-transform">
-                <svg class="w-5 h-5 text-[#0D6EFD]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <span class="w-11 h-11 rounded-xl bg-[#0f2d59]/10 text-[#0f2d59] flex items-center justify-center font-bold text-lg group-hover:scale-105 transition-transform">
+                <svg class="w-5 h-5 text-[#0f2d59]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
                 </svg>
               </span>
@@ -149,15 +169,15 @@
       
       <!-- Section Header -->
       <div class="text-center max-w-3xl mx-auto space-y-4">
-        <span class="text-xs font-bold uppercase tracking-widest text-[#0D6EFD] block">TECHNOLOGY SPECS</span>
+        <span class="text-xs font-bold uppercase tracking-widest text-[#0f2d59] block">TECHNOLOGY SPECS</span>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 font-outfit">Specialized Technology Architecture</h2>
-        <div class="w-12 h-1 bg-gradient-to-r from-[#0D6EFD] to-[#6F42C1] rounded mx-auto"></div>
+        <div class="w-12 h-1 bg-gradient-to-r from-[#0f2d59] to-[#6F42C1] rounded mx-auto"></div>
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-5xl mx-auto items-center">
         <!-- Tech Badges -->
         <div class="bg-slate-50 border border-slate-200 p-8 rounded-3xl space-y-6">
-          <h3 class="text-xl font-bold text-slate-900 font-outfit border-l-4 border-[#0D6EFD] pl-3.5">Languages & Frameworks</h3>
+          <h3 class="text-xl font-bold text-slate-900 font-outfit border-l-4 border-[#0f2d59] pl-3.5">Languages & Frameworks</h3>
           <div class="flex flex-wrap gap-2 pt-2">
             <% industry.techStack.forEach(tech => { %>
               <span class="text-xs font-bold text-slate-600 bg-white border border-slate-200 rounded-lg px-3.5 py-1.5"><%= tech %></span>
@@ -167,15 +187,15 @@
 
         <!-- Office Details & Contact -->
         <div class="bg-slate-50 border border-slate-200 p-8 rounded-3xl space-y-6">
-          <h3 class="text-xl font-bold text-slate-900 font-outfit border-l-4 border-[#6F42C1] pl-3.5">ZYNITH Technologies Core Desk</h3>
+          <h3 class="text-xl font-bold text-slate-900 font-outfit border-l-4 border-[#6F42C1] pl-3.5">Profuture Technologies Core Desk</h3>
           <div class="space-y-4 text-xs sm:text-sm font-semibold text-slate-600">
             <div class="flex items-start space-x-3">
               <svg class="w-4 h-4 text-[#6F42C1] flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-              <span>Apna Ghar Shalimar, Jaipur Region, Rajasthan, 301001, India</span>
+              <span>Rasoolpur Nawada, Industrial Area, Sector 62, Noida, Uttar Pradesh – 201301</span>
             </div>
             <div class="flex items-start space-x-3">
               <svg class="w-4 h-4 text-[#6F42C1] flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
-              <span>+91-9928290702</span>
+              <span>+91 62000 86078</span>
             </div>
           </div>
         </div>
@@ -192,7 +212,7 @@
       <div class="text-center max-w-3xl mx-auto space-y-4">
         <span class="text-xs font-bold uppercase tracking-widest text-[#6F42C1] block">FAQ GUIDE</span>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 font-outfit">Frequently Asked Questions</h2>
-        <div class="w-12 h-1 bg-gradient-to-r from-[#0D6EFD] to-[#6F42C1] rounded mx-auto"></div>
+        <div class="w-12 h-1 bg-gradient-to-r from-[#0f2d59] to-[#6F42C1] rounded mx-auto"></div>
       </div>
 
       <!-- Accordion FAQs elements -->
@@ -226,7 +246,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <!-- Rounded gradient banner box -->
-      <div class="bg-gradient-to-r from-[#0D6EFD] to-[#6F42C1] rounded-2xl p-8 sm:p-12 lg:px-16 lg:py-10 text-white relative overflow-hidden shadow-xl flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+      <div class="bg-gradient-to-r from-[#0f2d59] to-[#6F42C1] rounded-2xl p-8 sm:p-12 lg:px-16 lg:py-10 text-white relative overflow-hidden shadow-xl flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
         <!-- Glowing abstract overlay circles -->
         <div class="absolute -top-12 -left-12 w-48 h-48 bg-white/10 rounded-full blur-2xl"></div>
         <div class="absolute -bottom-16 -right-16 w-64 h-64 bg-white/10 rounded-full blur-2xl"></div>
@@ -299,7 +319,7 @@
     "name": "<%= industry.heroTitle %>",
     "serviceType": "Enterprise <%= industry.name %> Software Engineering",
     "provider": {
-      "@id": "https://zynithtechnologies.com/#organization"
+      "@id": "https://profuturetechnologies.in/#organization"
     },
     "description": "<%= industry.introText %>",
     "areaServed": ["IN", "US", "GB", "CA", "AU", "AE"]
@@ -315,7 +335,7 @@
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://zynithtechnologies.com"
+        "item": "https://profuturetechnologies.in"
       },
       {
         "@type": "ListItem",
